@@ -104,47 +104,11 @@
         .filter-btn:hover { border-color: var(--brand-primary); }
         .filter-btn.active { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25); }
 
-        /* BARRE DE RECHERCHE CATALOGUE */
-        .catalog-search-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            align-items: center;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 12px 16px;
-            margin-bottom: 28px;
-            box-shadow: var(--shadow-sm);
-        }
-        .catalog-search-input-wrap {
-            flex: 1;
-            min-width: 240px;
-            position: relative;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .catalog-search-input {
-            width: 100%;
-            background: var(--bg-main);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 11px 14px;
-            font-size: 0.92rem;
-            color: var(--text-main);
-            outline: none;
-        }
+        .catalog-search-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 12px 16px; margin-bottom: 28px; box-shadow: var(--shadow-sm); }
+        .catalog-search-input-wrap { flex: 1; min-width: 240px; position: relative; display: flex; align-items: center; gap: 10px; }
+        .catalog-search-input { width: 100%; background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 12px; padding: 11px 14px; font-size: 0.92rem; color: var(--text-main); outline: none; }
         .catalog-search-input:focus { border-color: var(--brand-primary); }
-        .catalog-count-pill {
-            font-size: 0.78rem;
-            font-weight: 800;
-            padding: 7px 13px;
-            border-radius: 999px;
-            background: var(--brand-soft);
-            color: var(--brand-primary);
-            white-space: nowrap;
-        }
+        .catalog-count-pill { font-size: 0.78rem; font-weight: 800; padding: 7px 13px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-primary); white-space: nowrap; }
 
         .catalog-subsections { display: flex; flex-direction: column; gap: 34px; }
         .catalog-subsection { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-xl); padding: 22px; }
@@ -170,65 +134,23 @@
         .feature-list li { display: flex; align-items: center; gap: 8px; }
         .check-dot { color: var(--emerald); font-weight: 800; }
 
-        /* TABLEAU DÉTAILLÉ POUR LA CASE OUTILS (Delivery Time / Price) */
-        .tool-detail-table-wrap {
-            margin-top: 10px;
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            overflow: hidden;
-            background: var(--bg-main);
-        }
-        .tool-detail-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.76rem;
-        }
-        .tool-detail-table thead {
-            background: var(--bg-alt);
-            color: var(--text-subtle);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            font-size: 0.68rem;
-        }
-        .tool-detail-table th, .tool-detail-table td {
-            padding: 8px 10px;
-            text-align: left;
-            border-bottom: 1px solid var(--border-color);
-            vertical-align: top;
-        }
+        .tool-detail-table-wrap { margin-top: 10px; border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background: var(--bg-main); }
+        .tool-detail-table { width: 100%; border-collapse: collapse; font-size: 0.76rem; }
+        .tool-detail-table thead { background: var(--bg-alt); color: var(--text-subtle); text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.68rem; }
+        .tool-detail-table th, .tool-detail-table td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--border-color); vertical-align: top; }
         .tool-detail-table tr:last-child td { border-bottom: none; }
         .tool-price-cell { font-weight: 800; color: var(--emerald); white-space: nowrap; text-align: right; }
         .tool-time-cell { color: var(--text-subtle); white-space: nowrap; }
-        .tool-order-mini {
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            padding: 5px 9px;
-            border-radius: 8px;
-            background: var(--emerald-dark);
-            color: #fff;
-            font-size: 0.72rem;
-            font-weight: 700;
-            margin-top: 4px;
-        }
+        .tool-order-mini { display: inline-flex; align-items: center; gap: 4px; padding: 5px 9px; border-radius: 8px; background: var(--emerald-dark); color: #fff; font-size: 0.72rem; font-weight: 700; margin-top: 4px; }
         .tool-order-mini:hover { background: #047857; }
 
         .card-footer { padding: 14px 20px 20px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
         .price-label { font-size: 0.7rem; text-transform: uppercase; color: var(--text-subtle); display: block; font-weight: 700; }
         .price-val { font-size: 1.3rem; font-weight: 800; }
-        .btn-card { display: inline-flex; align-items: center; gap: 7px; padding: 10px 14px; border-radius: 12px; background: var(--brand-primary); color: #fff; font-size: 0.82rem; font-weight: 700; transition: background 0.2s ease; }
-        .btn-card:hover { background: var(--brand-hover); }
         .btn-wa-order { display: inline-flex; align-items: center; gap: 7px; padding: 10px 15px; border-radius: 12px; background: var(--emerald-dark); color: #fff; font-size: 0.83rem; font-weight: 700; transition: background 0.2s ease; }
         .btn-wa-order:hover { background: #047857; }
 
-        .show-more-bar {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            margin-top: 24px;
-        }
+        .show-more-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 24px; }
 
         /* SERVICES */
         .grid-services { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 24px; }
@@ -238,8 +160,6 @@
         .service-icon { width: 52px; height: 52px; border-radius: 16px; background: var(--brand-soft); color: var(--brand-primary); display: flex; align-items: center; justify-content: center; }
         .btn-service { width: 100%; margin-top: 20px; padding: 13px 18px; border-radius: 12px; background: var(--bg-alt); border: 1px solid var(--border-color); color: var(--text-main); font-weight: 700; font-size: 0.9rem; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
         .btn-service:hover { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
-        .admin-service-controls { display: none; gap: 8px; margin-top: 10px; }
-        body.admin-authenticated .admin-service-controls { display: flex; }
         #adminServiceBtn { display: none; }
         body.admin-authenticated #adminServiceBtn { display: inline-flex; }
 
@@ -250,6 +170,7 @@
         .contact-badge { width: 44px; height: 44px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
         .form-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-xl); padding: 28px; box-shadow: var(--shadow-lg); }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .form-row-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
         .form-group { margin-bottom: 16px; }
         .form-group label { display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 7px; }
         .form-control { width: 100%; padding: 12px 14px; border-radius: 12px; background: var(--bg-main); border: 1px solid var(--border-color); color: var(--text-main); font-size: 0.92rem; outline: none; }
@@ -258,13 +179,11 @@
         .ticket-item { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 14px; padding: 14px 16px; margin-top: 12px; }
         .ticket-item-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
         .ticket-ref { font-family: monospace; font-weight: 800; color: var(--brand-primary); font-size: 0.9rem; }
-        .status-tag { padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; background: var(--brand-soft); color: var(--brand-primary); }
-        .status-tag.done { background: rgba(16, 185, 129, 0.16); color: var(--emerald); }
-        .status-tag.progress { background: rgba(245, 158, 11, 0.16); color: var(--amber); }
         .ticket-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
         .btn-mini { padding: 7px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
         .btn-wa { background: var(--emerald-dark); color: #fff; }
         .btn-mail { background: var(--bg-alt); border: 1px solid var(--border-color); color: var(--text-main); }
+        .btn-edit { background: var(--brand-soft); color: var(--brand-primary); border: 1px solid rgba(99, 102, 241, 0.35); }
         .btn-del { background: rgba(239, 68, 68, 0.14); color: var(--danger); }
 
         /* FOOTER */
@@ -279,33 +198,20 @@
         .modal-backdrop { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, 0.72); display: none; align-items: center; justify-content: center; padding: 16px; }
         .modal-backdrop.open { display: flex; }
         .modal-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-xl); width: 100%; max-width: 540px; padding: 26px; box-shadow: var(--shadow-lg); position: relative; max-height: 90vh; overflow-y: auto; }
-        .modal-box.wide { max-width: 860px; }
+        .modal-box.wide { max-width: 960px; }
         .modal-close { position: absolute; top: 18px; right: 18px; width: 34px; height: 34px; border-radius: 50%; background: var(--bg-alt); display: flex; align-items: center; justify-content: center; font-weight: 800; }
         .admin-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border-color); }
         .admin-tab { padding: 8px 14px; border-radius: 10px; font-size: 0.82rem; font-weight: 700; background: var(--bg-alt); color: var(--text-muted); border: 1px solid var(--border-color); }
         .admin-tab.active { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
         .admin-list-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--bg-main); border: 1px solid var(--border-color); margin-top: 10px; }
-        .auth-banner { background: var(--brand-soft); border: 1px solid rgba(99, 102, 241, 0.35); border-radius: 14px; padding: 12px 14px; font-size: 0.82rem; color: var(--text-main); margin-bottom: 16px; }
         .error-text { color: var(--danger); font-size: 0.82rem; font-weight: 700; margin-bottom: 12px; min-height: 18px; }
-        .pay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 18px; }
-        .pay-choice { padding: 10px 8px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--bg-main); text-align: center; font-size: 0.78rem; font-weight: 700; }
-        .pay-choice.selected { border: 2px solid var(--brand-primary); background: var(--brand-soft); color: var(--brand-primary); }
         .cart-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px; border-radius: 12px; background: var(--bg-main); border: 1px solid var(--border-color); margin-bottom: 10px; }
         .toast { position: fixed; bottom: 22px; right: 22px; z-index: 300; background: #0f172a; color: #fff; border: 1px solid #334155; padding: 14px 20px; border-radius: 14px; font-size: 0.88rem; font-weight: 700; box-shadow: var(--shadow-lg); transform: translateY(130%); opacity: 0; transition: all 0.28s ease; }
         .toast.show { transform: translateY(0); opacity: 1; }
-        .dl-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
-        .dl-pills { display: flex; flex-wrap: wrap; gap: 6px; }
-        .dl-pill-btn { padding: 6px 12px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; background: var(--bg-main); border: 1px solid var(--border-color); color: var(--text-muted); }
-        .dl-pill-btn.active { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
-        .access-badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; }
-        .access-badge.free { background: rgba(16, 185, 129, 0.16); color: var(--emerald); border: 1px solid rgba(16, 185, 129, 0.35); }
-        .access-badge.paid { background: rgba(245, 158, 11, 0.16); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.35); }
         .dl-source-tag { font-size: 0.72rem; font-weight: 700; color: var(--text-subtle); background: var(--bg-card); border: 1px solid var(--border-color); padding: 2px 8px; border-radius: 999px; }
-        .dl-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px; border-radius: 14px; background: var(--bg-main); border: 1px solid var(--border-color); margin-bottom: 10px; }
         .dl-meta { font-size: 0.78rem; color: var(--text-subtle); margin-top: 2px; }
-        .dl-link-chip { display: inline-block; font-size: 0.75rem; color: var(--brand-primary); word-break: break-all; margin-top: 4px; }
-        .pay-option-card { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--bg-main); margin-bottom: 10px; }
-        .pay-option-card.active { border: 2px solid var(--brand-primary); background: var(--brand-soft); }
+        .admin-panel-box { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+        .offer-edit-row { display: grid; grid-template-columns: 2fr 1fr 110px 40px; gap: 8px; margin-bottom: 8px; align-items: center; }
 
         @media (max-width: 960px) {
             .nav-links { display: none; }
@@ -314,7 +220,7 @@
             .footer-grid { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 640px) {
-            .form-row, .grid-services { grid-template-columns: 1fr; }
+            .form-row, .form-row-3, .grid-services, .offer-edit-row { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr; }
             .btn-admin-label, .btn-cart-label { display: none; }
         }
@@ -401,12 +307,7 @@
                     </p>
                 </div>
 
-                <div class="filter-bar" role="group" aria-label="Filtrer le catalogue">
-                    <button type="button" class="filter-btn active" data-filter="all" onclick="setFilter('all')">Tout</button>
-                    <button type="button" class="filter-btn" data-filter="app" onclick="setFilter('app')">Applications</button>
-                    <button type="button" class="filter-btn" data-filter="software" onclick="setFilter('software')">Logiciels</button>
-                    <button type="button" class="filter-btn" data-filter="tool" onclick="setFilter('tool')">Outils GSM</button>
-                </div>
+                <div id="catalogFilterBar" class="filter-bar" role="group" aria-label="Filtrer le catalogue"></div>
             </div>
 
             <!-- BARRE DE RECHERCHE INSTANTANÉE -->
@@ -553,15 +454,15 @@
         </div>
     </footer>
 
-    <!-- MODALE AUTHENTIFICATION ADMIN -->
+    <!-- MODALE AUTHENTIFICATION ADMIN (SANS AFFICHAGE DU MOT DE PASSE) -->
     <div id="authModal" class="modal-backdrop">
         <div class="modal-box">
             <button type="button" class="modal-close" onclick="closeAuthModal()">✕</button>
             <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 6px;">Authentification Administrateur</h3>
-            <div id="firstSetupBanner" class="auth-banner">Identifiant initial : <code>admin</code> / Mot de passe : <code>arjeson123</code></div>
+            <p style="font-size: 0.85rem; color: var(--text-subtle); margin-bottom: 16px;">Entrez votre identifiant et votre mot de passe administrateur.</p>
             <form id="authLoginForm">
-                <div class="form-group"><label for="authUser">Identifiant *</label><input type="text" id="authUser" class="form-control" required></div>
-                <div class="form-group"><label for="authPass">Mot de passe *</label><input type="password" id="authPass" class="form-control" required></div>
+                <div class="form-group"><label for="authUser">Identifiant *</label><input type="text" id="authUser" class="form-control" required autocomplete="username"></div>
+                <div class="form-group"><label for="authPass">Mot de passe *</label><input type="password" id="authPass" class="form-control" required autocomplete="current-password"></div>
                 <div id="authError" class="error-text"></div>
                 <button type="submit" class="btn-primary" style="width: 100%;">Se connecter</button>
             </form>
@@ -591,27 +492,39 @@
                     <h3 style="font-size: 1.3rem; font-weight: 800;">Gestion Admin — MEDIA LINK</h3>
                     <div id="adminSessionInfo" style="font-size:0.8rem; color:var(--emerald); font-weight:700;"></div>
                 </div>
-                <button type="button" class="btn-mini btn-del" onclick="logoutAdmin()">Se déconnecter</button>
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                    <button type="button" class="btn-mini btn-mail" onclick="resetCatalogToDefault()">Réinitialiser défaut</button>
+                    <button type="button" class="btn-mini btn-del" onclick="logoutAdmin()">Se déconnecter</button>
+                </div>
             </div>
             <div class="admin-tabs" role="tablist">
                 <button type="button" class="admin-tab active" data-admin-tab="products" onclick="switchAdminTab('products')">Catalogue</button>
+                <button type="button" class="admin-tab" data-admin-tab="categories" onclick="switchAdminTab('categories')">Catalogues / Catégories</button>
                 <button type="button" class="admin-tab" data-admin-tab="services" onclick="switchAdminTab('services')">Services</button>
                 <button type="button" class="admin-tab" data-admin-tab="tickets" onclick="switchAdminTab('tickets')">Tickets</button>
+                <button type="button" class="admin-tab" data-admin-tab="admins" onclick="switchAdminTab('admins')">Admins</button>
             </div>
+
+            <!-- ONGLET CATALOGUE (AJOUT + MODIFICATION + SUPPRESSION + TOUTES DONNÉES) -->
             <div id="adminTabProducts">
-                <form id="adminProductForm" style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:14px; padding:14px; margin-bottom:14px;">
-                    <div class="form-row">
+                <form id="adminProductForm" class="admin-panel-box">
+                    <input type="hidden" id="admProdEditId">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                        <strong id="admProdFormTitle">Ajouter un élément au catalogue</strong>
+                        <button type="button" id="admProdCancelEdit" class="btn-mini btn-mail" style="display:none;" onclick="cancelProductEdit()">Annuler modification</button>
+                    </div>
+                    <div class="form-row-3">
                         <div class="form-group" style="margin-bottom:10px;">
                             <label for="admProdTitle">Titre *</label>
                             <input type="text" id="admProdTitle" class="form-control" required placeholder="Nom de l'application ou outil">
                         </div>
                         <div class="form-group" style="margin-bottom:10px;">
-                            <label for="admProdCat">Catégorie *</label>
-                            <select id="admProdCat" class="form-control">
-                                <option value="app">Application</option>
-                                <option value="software">Logiciel</option>
-                                <option value="tool">Outil GSM</option>
-                            </select>
+                            <label for="admProdCat">Catalogue / Catégorie *</label>
+                            <select id="admProdCat" class="form-control"></select>
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admProdBadge">Badge</label>
+                            <input type="text" id="admProdBadge" class="form-control" placeholder="Ex: Pro, Auto API, Licence">
                         </div>
                     </div>
                     <div class="form-row">
@@ -620,21 +533,58 @@
                             <input type="text" id="admProdSub" class="form-control" placeholder="Ex: Licence 1 PC">
                         </div>
                         <div class="form-group" style="margin-bottom:10px;">
-                            <label for="admProdPrice">Prix ($)</label>
+                            <label for="admProdPrice">Prix de base ($)</label>
                             <input type="number" step="0.01" min="0" id="admProdPrice" class="form-control" value="0">
                         </div>
                     </div>
                     <div class="form-group" style="margin-bottom:10px;">
-                        <label for="admProdDesc">Description</label>
-                        <input type="text" id="admProdDesc" class="form-control" placeholder="Courte description">
+                        <label for="admProdDesc">Description (ou 1 point par ligne pour apps/logiciels)</label>
+                        <textarea id="admProdDesc" rows="2" class="form-control" placeholder="Description courte"></textarea>
                     </div>
-                    <button type="submit" class="btn-primary" style="padding:10px 18px;">Ajouter au catalogue</button>
+                    <div id="admToolOffersBox" style="display:none; margin-bottom:10px; border-top:1px solid var(--border-color); padding-top:10px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                            <label style="font-size:0.78rem; font-weight:800; text-transform:uppercase;">Offres / Tarifs de l'outil GSM</label>
+                            <button type="button" class="btn-mini btn-edit" onclick="addOfferRow()">+ Ajouter une offre</button>
+                        </div>
+                        <div id="admToolOffersList"></div>
+                    </div>
+                    <button type="submit" id="admProdSubmitBtn" class="btn-primary" style="padding:10px 18px;">Ajouter au catalogue</button>
                 </form>
-                <input type="text" id="adminSearchInput" class="form-control" oninput="renderAdminPanel()" placeholder="Filtrer dans le catalogue admin..." style="margin-bottom:10px;">
+
+                <div class="form-row" style="margin-bottom:10px;">
+                    <input type="text" id="adminSearchInput" class="form-control" oninput="renderAdminPanel()" placeholder="Rechercher dans tout le catalogue admin...">
+                    <select id="adminCatFilter" class="form-control" onchange="renderAdminPanel()"></select>
+                </div>
+                <div id="adminCatalogSummary" class="dl-meta" style="margin-bottom:8px;"></div>
                 <div id="adminCatalogList"></div>
             </div>
+
+            <!-- ONGLET CATALOGUES / CATÉGORIES -->
+            <div id="adminTabCategories" style="display:none;">
+                <form id="adminCategoryForm" class="admin-panel-box">
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admCatLabel">Nom du catalogue / catégorie *</label>
+                            <input type="text" id="admCatLabel" class="form-control" required placeholder="Ex: Comptes Streaming, Box GSM">
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admCatDesc">Description</label>
+                            <input type="text" id="admCatDesc" class="form-control" placeholder="Description affichée dans le catalogue">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary" style="padding:10px 18px;">Ajouter un catalogue</button>
+                </form>
+                <div id="adminCategoriesList"></div>
+            </div>
+
+            <!-- ONGLET SERVICES -->
             <div id="adminTabServices" style="display:none;">
-                <form id="adminServiceForm" style="background:var(--bg-main); border:1px solid var(--border-color); border-radius:14px; padding:14px; margin-bottom:14px;">
+                <form id="adminServiceForm" class="admin-panel-box">
+                    <input type="hidden" id="admSrvEditId">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                        <strong id="admSrvFormTitle">Ajouter un service</strong>
+                        <button type="button" id="admSrvCancelEdit" class="btn-mini btn-mail" style="display:none;" onclick="cancelServiceEdit()">Annuler</button>
+                    </div>
                     <div class="form-row">
                         <div class="form-group" style="margin-bottom:10px;">
                             <label for="admSrvTitle">Titre du service *</label>
@@ -649,12 +599,33 @@
                         <label for="admSrvDesc">Description *</label>
                         <input type="text" id="admSrvDesc" class="form-control" required placeholder="Détails de la prestation">
                     </div>
-                    <button type="submit" class="btn-primary" style="padding:10px 18px;">Ajouter le service</button>
+                    <button type="submit" id="admSrvSubmitBtn" class="btn-primary" style="padding:10px 18px;">Ajouter le service</button>
                 </form>
                 <div id="adminServicesList"></div>
             </div>
+
+            <!-- ONGLET TICKETS -->
             <div id="adminTabTickets" style="display:none;">
                 <div id="adminTicketsList"></div>
+            </div>
+
+            <!-- ONGLET ADMINS (AJOUT & SUPPRESSION) -->
+            <div id="adminTabAdmins" style="display:none;">
+                <form id="adminAccountForm" class="admin-panel-box">
+                    <strong style="display:block; margin-bottom:10px;">Ajouter un administrateur</strong>
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admNewUser">Identifiant *</label>
+                            <input type="text" id="admNewUser" class="form-control" required placeholder="Ex: technicien1">
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admNewPass">Mot de passe *</label>
+                            <input type="password" id="admNewPass" class="form-control" required minlength="4" placeholder="Mot de passe">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary" style="padding:10px 18px;">Ajouter l'administrateur</button>
+                </form>
+                <div id="adminAccountsList"></div>
             </div>
         </div>
     </div>
@@ -664,1001 +635,198 @@
     <script>
         const WHATSAPP_NUMBER = '243898818072';
         const TOOLS_INITIAL_VISIBLE = 20;
+        const STORAGE_KEYS = {
+            products: 'arjeson_products_v1',
+            categories: 'arjeson_categories_v1',
+            services: 'arjeson_services_v1',
+            admins: 'arjeson_admins_v1',
+            tickets: 'arjeson_tickets',
+            cart: 'arjeson_cart'
+        };
 
         /* ==================== BASE COMPLÈTE DES OUTILS GSM / LICENCES ==================== */
         const SERVER_TOOLS = [
-            {
-                id: 'tool-uat-pro-api', title: 'UAT PRO API', badge: 'Auto API',
-                items: [
-                    ['Uat PRO Renew (1-year)', 'Minutes', 15.6],
-                    ['Uat PRO Activate/Renew (6-months)', 'Minutes', 15.6],
-                    ['Uat PRO Activate/Renew (3-months)', 'Minutes', 8.55],
-                    ['Uat PRO Activate (1-year)', 'Minutes', 30.6],
-                    ['Uat PRO Activate (2-years)', 'Minutes', 50.6],
-                    ['Uat PRO Renew (2-years)', 'Minutes', 40.6]
-                ]
-            },
-            {
-                id: 'tool-rental-server-1', title: 'TOOL RENTAL ◼ SERVER 1 ✅', badge: 'Rental',
-                items: [
-                    ['CERBERUS PRO TOOL - RENT-{ Auto Username + Password = [Time: ☛ 6 Hours }', 'Minutes', 1.6],
-                    ['DFT Pro Tool Rent (Login + Password) [Time: 45 Hours]', '1-5 Minutes', 1.1],
-                    ['MOTOKINGPRO RENTAL 24H 1PC', '1-10 Minutes', 3.9]
-                ]
-            },
-            {
-                id: 'tool-anonymous', title: 'Anonymous TOOL', badge: 'Auto API',
-                items: [['Anonymous TOOL AUTO API EXISTING USER', 'Minutes', 0.294]]
-            },
-            {
-                id: 'tool-infinity-ios', title: 'Infinity IOS Credits ✅ Official reseller', badge: 'Credits',
-                items: [
-                    ['Infinity Online Service (IOS) - 10 Credits', 'Minutes', 2.608],
-                    ['Infinity Online Service (IOS) - 100 Credits', 'Minutes', 26.5],
-                    ['Infinity Online Service (IOS) - 200 Credits', 'Minutes', 52.5],
-                    ['Infinity Online Service (IOS) - 5 Credits', 'Minutes', 1.6],
-                    ['Infinity Online Service (IOS) - 50 Credits', 'Minutes', 13.5],
-                    ['Infinity Online Service (IOS) - 250 Credits', 'Minutes', 65.5],
-                    ['Infinity Online Service (IOS) - 150 Credits', 'Minutes', 39.5],
-                    ['Infinity Online Service (IOS) - 75 Credits', 'Minutes', 20],
-                    ['Infinity Online Service (IOS) - 25 Credits', 'Minutes', 6.9],
-                    ['Infinity Online Service (IOS) - 40 Credits', 'Minutes', 10.9],
-                    ['Infinity Online Service (IOS) - 20 Credits', 'Minutes', 5.6],
-                    ['Infinity Online Service (IOS) - 500 Credits', 'Minutes', 130.5]
-                ]
-            },
-            {
-                id: 'tool-dft-pro-rent', title: 'DFT Pro Rent', badge: 'Rental',
-                items: [['DFT Pro Tool Rent (Login + Password) [Time: 45 Hours]', 'Minutes', 1.2]]
-            },
-            {
-                id: 'tool-cerberus-rent', title: 'CERBERUS PRO TOOL - RENT', badge: 'Rental',
-                items: [['CERBERUS PRO TOOL - RENT-{ Auto Username + Password = [Time: ☛ 6 Hours }', 'Minutes', 1.6]]
-            },
-            {
-                id: 'tool-xiaomi-service', title: 'xiaomiservicetool', badge: 'Credits',
-                items: [['Xiaomi Service Tool AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit', 'Minutes', 0.942]]
-            },
-            {
-                id: 'tool-pulsarunlock', title: 'Service Group', badge: 'Credits',
-                items: [['Add credits to Pulsarunlock user', 'Minutes', 1.0301]]
-            },
-            {
-                id: 'tool-ultra-auth', title: 'Ultra Auth Tool', badge: 'Auth',
-                items: [['Ultra auth Tool (UAT) QC/ MTK/ FDL / FRP Reset All Operation Support [Existing User]', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-best-frp', title: 'BEST FRP TOOL', badge: 'FRP',
-                items: [['BEST FRP TOOL Flash/EFS/Mi Cloud Credit', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-w2r-schematic', title: 'W2R Solutions Schematic', badge: 'License',
-                items: [
-                    ['W2R Schematic Activation – 1 Year [1 PC]', 'Minutes', 18.191],
-                    ['W2R Schematic Activation – 1 Year [3 PC]', 'Minutes', 46.377],
-                    ['W2R Schematic Activation – 1 Year [2 PC]', 'Minutes', 33.6],
-                    ['W2R Schematic Activation – 2 Years [1 PC]', 'Minutes', 33.6],
-                    ['W2R Schematic Activation – 3 Years [1 PC]', 'Minutes', 48.7]
-                ]
-            },
-            {
-                id: 'tool-bmt-pro', title: 'BMT Pro License', badge: 'License',
-                items: [
-                    ['BMT-USB Redirector Technician Edition 1 Month Activation', 'Minutes', 4.7],
-                    ['BMT Pro Credits [Existing Users]', 'Minutes', 0.958],
-                    ['BMT Pro License 1 Years [ New & Renew ] Bypass iCloud / MDM / FMI OFF / Repair CFG', 'Minutes', 51.7]
-                ]
-            },
-            {
-                id: 'tool-novafix', title: 'NovaFixTool✅️', badge: 'License',
-                items: [['NOVA FIX TOOL Activation [3 Months - 1 Pc]', 'Minutes', 9]]
-            },
-            {
-                id: 'tool-br-frp', title: 'BR FRP TOOL✅️', badge: 'Credits',
-                items: [['BR FRP TOOL Xiaomi FRP Credit Refill - Any Quantity Instant✅️', 'Minutes', 0.906]]
-            },
-            {
-                id: 'tool-bootblast', title: 'bootblast Diagnose Tool', badge: 'Credits',
-                items: [
-                    ['bootblast Diagnose Tool Credits [25 Credits]✅️', 'Minutes', 16.99],
-                    ['bootblast Diagnose Tool Credits [10 Credits]✅️', 'Minutes', 10.89]
-                ]
-            },
-            {
-                id: 'tool-umt-online', title: 'UMT Online Tool', badge: 'License',
-                items: [
-                    ['UMTv2 Online - 1 Year Activation', '1-5 Minutes', 19.35],
-                    ['UMTv2 Online - 1 Year x 2 PCs', 'Minutes', 36.85],
-                    ['UMTv2 Online - 6 Months Activation', 'Minutes', 10.35],
-                    ['UMTv2 Online - 6 Month x 2 PC', 'Minutes', 20.35],
-                    ['UMTv2 Online - 3 Months Activation', 'Minutes', 7.25],
-                    ['UMTv2 Online - 3 Month x 2 PC', 'Minutes', 12.85]
-                ]
-            },
-            {
-                id: 'tool-satrix', title: 'SatrixTool✅️', badge: 'Credits',
-                items: [['SatrixTool Refill Credits [ Exiting User ] Samsung Network Unlock✅️', 'Minutes', 0.834]]
-            },
-            {
-                id: 'tool-motounlock', title: 'MotoUnlock Tool ( Official Distirbutor )✅️', badge: 'Official',
-                items: [
-                    ['MotoUnlockTool FRP,MDM,Bootloader Unlock,Dual Imei,CPID,Network Unlock,Flash [New User]', 'Minutes', 1.179],
-                    ['MotoUnlockTool FRP,MDM,Bootloader Unlock,Dual Imei,CPID,Network Unlock,Flash [Existing User]', 'Minutes', 1.179]
-                ]
-            },
-            {
-                id: 'tool-mrprofixer', title: 'MRPROFIXER AUTH TOOL', badge: 'Auth',
-                items: [['MRPROFIXER AUTH TOOL', 'Minutes', 0.989]]
-            },
-            {
-                id: 'tool-gold-unlocker', title: 'Gold-Unlocker Xiaomi', badge: 'Xiaomi',
-                items: [['Gold-Unlocker Xiaomi FRP Credit [ Existing User]', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-moto-key', title: 'MOTO-KEY MWORKER TOOL', badge: 'Credits',
-                items: [['[MWorker-Tool] Moto-Key Credits', 'Minutes', 0.989]]
-            },
-            {
-                id: 'tool-tira-unlocker', title: 'Tira Unlocker', badge: 'Credits',
-                items: [
-                    ['Tira unlocker [ Samsung + LG + XIAOMI + Alcatel + TINNO + Google + Vivo + Realme + MOTO ] Existing user', 'Minutes', 0.628],
-                    ['Tira unlocker [ Samsung + LG + XIAOMI + Alcatel + TINNO + Google + Vivo + Realme + MOTO ] new user [ Auto API ]', 'Minutes', 0.628]
-                ]
-            },
-            {
-                id: 'tool-knoxvanguard', title: 'Knoxvanguard.app', badge: 'KG Bypass',
-                items: [
-                    ['MG Unlocker Pro Samsung KG Bypass Instant Code [ kg.mgunlocker.com ]', 'Minutes', 1.25],
-                    ['Knoxvanguard.app - Bypass KG Samsung APP - No Refund', 'Minutes', 0.886],
-                    ['Knoxvanguard.app - Bypass KG Samsung APP - No Refund', 'Minutes', 0.844],
-                    ['KNOX.MX PRO ✅ KG Bypass | Instant ⚡ [ knoxmx.pro ]', 'Minutes', 0.833]
-                ]
-            },
-            {
-                id: 'tool-trantools', title: 'trantools✅️', badge: 'Credits',
-                items: [['TranTools Credits Refill✅️', 'Minutes', 0.968]]
-            },
-            {
-                id: 'tool-android-master', title: 'Android Master Tool ✅️', badge: 'License',
-                items: [
-                    ['Android Master Tool Starter Plan 3 months', 'Minutes', 13.1],
-                    ['Android Master Tool Professional Plan 6 months', 'Minutes', 20.6],
-                    ['Android Master Tool Enterprise Plan - 12 months', 'Minutes', 28.2]
-                ]
-            },
-            {
-                id: 'tool-movilfixkg', title: 'Movilfixkg.store', badge: 'KG Guard',
-                items: [['Movilfixkg.store - KG GUARD', 'Minutes', 1]]
-            },
-            {
-                id: 'tool-mg-unlocker', title: 'MG Unlocker Pro✅️', badge: 'License',
-                items: [
-                    ['MG Unlocker Pro - Premium Package 1 Year', 'Minutes', 51.809],
-                    ['MG Unlocker Credit refill', 'Minutes', 0.948]
-                ]
-            },
-            {
-                id: 'tool-auth-flash', title: 'Auth Flash Tool ✅️', badge: 'Auth',
-                items: [
-                    ['authflash.com AFT Xiaomi Auth Flash Credits - Refill To Old Account', 'Minutes', 0.751],
-                    ['Auth Flash Pro Tool ( AFT PRO ) New Account Credit', 'Minutes', 0.751]
-                ]
-            },
-            {
-                id: 'tool-ts-tool', title: 'TS TOOL - DISTRIBUIDOR', badge: 'License',
-                items: [['Ts Tool 6 Months Activation', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-license-key-office', title: 'License key (Windows / Office)', badge: 'Office',
-                items: [
-                    ['Microsoft Office 2021 Professional Plus - Genuine Bind License Key 1 PC Life Time', 'Minutes', 8.4],
-                    ['Microsoft Office 2016 Professional Plus - Genuine Bind License Key 1 PC Life Time ✅', 'Minutes', 4.4],
-                    ['Microsoft Office 2019 Professional Plus - Genuine Bind License Key 1 PC Life Time ✅', 'Minutes', 4.3],
-                    ['Microsoft 365 Education Advanced – 5 Devices, 100GB OneDrive', 'Minutes', 2],
-                    ['Microsoft Office 365 [ Genuine Account ] Only Android / iOS ✅', 'Minutes', 3.1],
-                    ['Microsoft Office 365 [ Genuine Account ] Windows / macOS / Android / iOS + 100GB OneDrive ✅', 'Minutes', 3.2],
-                    ['Microsoft Office 365 Professional Plus Genuine Account - Online A3 ✅', 'Minutes', 3.2],
-                    ['Microsoft Office 2021 PHONE KEY - 1 PC ✅', 'Minutes', 5.7],
-                    ['Microsoft Office 2021 Professional Plus ONLINE KEY - 1 PC', 'Minutes', 18.2],
-                    ['Microsoft Office 2010 Professional Plus ONLINE KEY - 1 PC', 'Minutes', 4.7],
-                    ['Microsoft Office 2016 Professional Plus ONLINE KEY - 1 PC✅', 'Minutes', 9.2],
-                    ['Microsoft Office 2019 Professional Plus ONLINE KEY - 1 PC✅', 'Minutes', 11.3]
-                ]
-            },
-            {
-                id: 'tool-gsmkg', title: 'GsmKgtool✅️', badge: 'License',
-                items: [
-                    ['Gsmkg Tool ( Activation 6 Month )', 'Minutes', 30.97],
-                    ['Gsmkg Tool ( Activation 12 Month )', 'Minutes', 40.914]
-                ]
-            },
-            {
-                id: 'tool-extra-tool', title: 'Extra-Tool', badge: 'Account',
-                items: [
-                    ['Extra-Tool Create New User', 'Minutes', 0.845],
-                    ['Extra-Tool Transfer User', 'Minutes', 0.845]
-                ]
-            },
-            {
-                id: 'tool-xiaomi-frp-pro', title: 'Xiaomi FRP Tool ( Official Distirbutor )✅️', badge: 'Auto API',
-                items: [['Xiaomi FRPTooIPRO AUTO API', 'Minutes', 1.056]]
-            },
-            {
-                id: 'tool-global-realme', title: 'Global Realme Tool ( Official Distirbutor )✅️', badge: 'OTP',
-                items: [['Global Realme OTP Tool ✅', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-m-pro', title: 'M-PRO TOOL ( Official Main Distributor )✅️', badge: 'Xiaomi',
-                items: [
-                    ['M-PRO TOOL FRP| FDL | UBL | FLASH [Old/Existing Users] Credit ✅️', 'Minutes', 0.979],
-                    ['M-PRO TOOL [New User Registration] ⚡️', 'Minutes', 0.979]
-                ]
-            },
-            {
-                id: 'tool-matauth', title: 'Matauth Tool Official Distirbutor ✅️', badge: 'Auto API',
-                items: [['MAT AUTH TOOL AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit', 'Minutes', 0.168]]
-            },
-            {
-                id: 'tool-xiaomi-fix-pro', title: 'XIAOMI FIX PRO AUTH TOOL ✅️', badge: 'Auth',
-                items: [['Xaiomi Fix Pro Tool QC/ MTK/ FDL / FRP / EFS Reset [ Existing User ]', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-mesallah', title: 'Mesallah Hardware Tool', badge: 'Hardware',
-                items: [['Mesallah Hardware Tool (مسلة) [1 PC 1 Mobile 12 Months]', 'Minutes', 17.09]]
-            },
-            {
-                id: 'tool-mobiledit', title: 'MOBILedit Ultra', badge: 'License',
-                items: [['Mobiledit Ultra 9.8 Tool 1 Year Activation (1 PC)✅️', 'Minutes', 6.7]]
-            },
-            {
-                id: 'tool-realmefix', title: 'RealmeFix Tools MTK+Qualcomm', badge: 'Auto API',
-                items: [['RealmeFix Realme (O+ Support) Auto Api ✅️', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-zenauth', title: 'zenauthtool', badge: 'Auth',
-                items: [['Zen Auth Tool Flash/EFS/Mi Cloud Credit ✅️', 'Minutes', 0.979]]
-            },
-            {
-                id: 'tool-penguinmulti', title: 'PENGUINEMULTI TOOL✅️', badge: 'Credits',
-                items: [['Penguin Multi tool Credits Recharge', 'Minutes', 0.876]]
-            },
-            {
-                id: 'tool-card-visit', title: 'card-visit.net', badge: 'License',
-                items: [
-                    ['Card-Visit.Net License 2 Year Active/Renew', 'Minutes', 14.899],
-                    ['Card-Visit.Net License 1 Year Active/Renew', 'Minutes', 9.799],
-                    ['Card-Visit.Net License 6 Months Active/Renew', 'Minutes', 6.399],
-                    ['Card-Visit.Net License 3 Months Active/Renew', 'Minutes', 4.249]
-                ]
-            },
-            {
-                id: 'tool-authflasher', title: 'AuthFlasher-Tool', badge: 'Realme',
-                items: [['Authflasher RealmeFix Realme (O+ Support)1✅️', 'Minutes', 1.65]]
-            },
-            {
-                id: 'tool-goldxiaomi', title: 'goldxiaomitool', badge: 'Credits',
-                items: [['Gold Xiaomi Auth Tool Recharge Credit (existing user)', 'Minutes', 0.567]]
-            },
-            {
-                id: 'tool-anytool', title: 'Anytool Xiaomi', badge: 'Auto API',
-                items: [
-                    ['O+Support Realme OneClick Otp (Qlm+Mtk)', 'Minutes', 5.59],
-                    ['Anytool AUTO API EXISTING USER For Xiaomi Flash/Frp/Fdl Credit )✅️', 'Minutes', 0.718]
-                ]
-            },
-            {
-                id: 'tool-gapro', title: 'GAPro Login Tool [ Realme-OnePlus-Oppo]', badge: 'OTP',
-                items: [
-                    ['GA Pro Tool Any Quantity Credits (1Phone= 1 Credits)', 'Minutes', 1.195],
-                    ['GAPro Login Tool - Realme RCSM OTP (Flash AUTH)', 'Minutes', 2],
-                    ['GAPro Login Tool - Oneplus OTP (Flash AUTH)', 'Minutes', 17.1]
-                ]
-            },
-            {
-                id: 'tool-pixelunlock', title: 'PixelUnlock Tool', badge: 'Pixel',
-                items: [['Pixel Unlock Tool Credits ( All Google Pixel )✅️', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-x-tool-pro', title: 'X-TOOL PRO', badge: 'Auto API',
-                items: [['X-TOOL PRO AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit✅️', 'Minutes', 0.989]]
-            },
-            {
-                id: 'tool-chatgpt', title: 'ChatGPT', badge: 'AI',
-                items: [['ChatGPT Plus 1 Month - Random Account/Email, Private | All Countries', 'Minutes', 18.399]]
-            },
-            {
-                id: 'tool-krdt', title: 'KRDT Utility Pro', badge: 'License',
-                items: [
-                    ['KRDT Utility Pro Tool 3 Months Activation✅️', 'Minutes', 0],
-                    ['KRDT Utility Pro Tool 6 Months Activation✅️', 'Minutes', 20.199],
-                    ['KRDT Utility Pro Tool 1 Year Activation✅️', 'Minutes', 33.199]
-                ]
-            },
-            {
-                id: 'tool-zxw', title: 'Zxw Hardware Tools Online Activation ✅', badge: 'Hardware',
-                items: [['ZXW 1 Year Online Account Activation [ INSTANT]', 'Minutes', 45.08]]
-            },
-            {
-                id: 'tool-hello-firmware', title: 'Hello-Firmware (Package & Credit) ✅', badge: 'Firmware',
-                items: [
-                    ['Hello-Firmware - Package - 1 Year Ultra Premium [Password Access] ✅', 'Minutes', 53.7],
-                    ['Hello-Firmware - Package - 1 Year HF Fan Edition Pack [Password Access] ✅', 'Minutes', 66.4],
-                    ['Hello-Firmware - Package - 1 Year Premium User [Password Access] ✅', 'Minutes', 40.4],
-                    ['Hello-Firmware - Package - 1. ONE Premium File ✅', 'Minutes', 4.25],
-                    ['Hello-Firmware - Package - 3 Month. Silver [No Password] ✅', 'Minutes', 14.2],
-                    ['Hello-Firmware - Package - 6 Month Gold User [Password Access] ✅', 'Minutes', 23.95]
-                ]
-            },
-            {
-                id: 'tool-key-tool', title: 'KEY-TOOL ( Official Reseller )✅️', badge: 'Credits',
-                items: [['KEY-Tool [ Coolpad,LG,Motorola,OnePlus,Samsung,ZTE ] Credits Existing user', 'Minutes', 0.7]]
-            },
-            {
-                id: 'tool-frp-tool-pro', title: 'FRP TooL PRO ( Official Distirbutor )✅️', badge: 'Auto API',
-                items: [['FRPToolPRO Credits AUTO API Instant ✅️', 'Minutes', 1.02]]
-            },
-            {
-                id: 'tool-o-plus-support', title: 'O+ Support Tool ( Official Reseller )✅️', badge: 'OTP',
-                items: [
-                    ['O+Support Realme Flash Otp (No Need imei ) TOOL V4.00✔️', 'Minutes', 6],
-                    ['O+Support TECNO/INFINIX/ITEL AntiCrack LOADER', 'Minutes', 0]
-                ]
-            },
-            {
-                id: 'tool-gsm-theme', title: 'GSM Theme UNLOCKING WEB SERVICE ✅', badge: 'Script',
-                items: [
-                    ['GSM Theme Unlocking Script – Lifetime Activation', 'Minutes', 86],
-                    ['GSM Theme Script Activation 1 Year Full Setup', 'Minutes', 0],
-                    ['GSM Theme Unlocking Script – Renew (1 Year)', 'Minutes', 76],
-                    ['GSM Pay 1 Year Activation Code', 'Minutes', 70.6]
-                ]
-            },
-            {
-                id: 'tool-xiaomipaid', title: 'XiaomiPaid Tool ( Official Distirbutor )✅️', badge: 'OTP',
-                items: [
-                    ['XiaomiPaid EXISTING USER Frp, Fdl, V6 Credit✅️', 'Minutes', 0],
-                    ['Xaomi Paid REALME OTP GENERATE', 'Minutes', 1.03],
-                    ['Xaomi Paid ONEPLUS OTP GENERATE', 'Minutes', 0]
-                ]
-            },
-            {
-                id: 'tool-zhizhen', title: 'Zhizhen Schematics Tool Official ✅️', badge: 'Schematic',
-                items: [
-                    ['Zhizhen Schematics Activation (1 User / 3 Months)', 'Minutes', 4.889],
-                    ['Zhizhen Schematics Activation (1 User / 12 Months)', 'Minutes', 15.3],
-                    ['Zhizhen Schematics Activation (1 User / 6 Months)', 'Minutes', 8.6]
-                ]
-            },
-            {
-                id: 'tool-a2z-frp', title: 'A2Z FRP TOOL', badge: 'Auto API',
-                items: [['A2Z-FRP AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit✅️', 'Minutes', 1]]
-            },
-            {
-                id: 'tool-onlinefrp', title: 'OnlineFRP Tool', badge: 'Credits',
-                items: [['OnlineFRPTool OFT Existing Credits Transfer ✅️', 'Minutes', 1.082]]
-            },
-            {
-                id: 'tool-fire-frp', title: 'Fire FRP Tool✅️', badge: 'Xiaomi',
-                items: [['Fire FRP Tool Credits For Xiaomi FRP Unlock & FDL Auth (Existing User)✅️', 'Minutes', 0.567]]
-            },
-            {
-                id: 'tool-eaglemulti', title: 'Eaglemultitool { Direct Source }', badge: 'Credits',
-                items: [['Eagle Multi Tool Credit [ SAMSUNG + Nokia HMD + OPPO + Realme + OnePlus ]', 'Minutes', 0.721]]
-            },
-            {
-                id: 'tool-emmc-ufs', title: 'EMMC-UFS', badge: 'License',
-                items: [
-                    ['EMMC-UFS Tool Activation 3 Month', 'Minutes', 15.499],
-                    ['EMMC-UFS Tool Activation 1 year', 'Minutes', 45.59],
-                    ['EMMC-UFS Tool Activation 6 Month', 'Minutes', 25.599]
-                ]
-            },
-            {
-                id: 'tool-galaxy-multi', title: 'Galaxy Multi Tool ( GMT TOOL )', badge: 'License',
-                items: [
-                    ['Galaxy Multi Tool - 3 Months', 'Minutes', 12.5],
-                    ['Galaxy Multi Tool 1 Year', 'Minutes', 21.5],
-                    ['Galaxy Multi Tool (GMT) Credits [Transfer to Existing User]', 'Minutes', 0.773]
-                ]
-            },
-            {
-                id: 'tool-infinity-best3', title: 'Infinity [BEST3]', badge: 'Digital',
-                items: [
-                    ['Infinity [BEST3] Online / Digital (24 Hours)', 'Minutes', 4.9],
-                    ['Infinity [BEST3] Online / Digital (1 Week)', 'Minutes', 7.6]
-                ]
-            },
-            {
-                id: 'tool-rft-loader', title: 'RFT Loader ✅ Official distributor', badge: 'OTP',
-                items: [
-                    ['RFT Loader - Realme Auth Flash + One Click FRP Tool OTP', 'Minutes', 5.5],
-                    ['RFT Loader - Xiaomi FRP Auth OTP', 'Minutes', 10.8],
-                    ['RFT Loader Credits [Existing User]', 'Minutes', 0.984]
-                ]
-            },
-            {
-                id: 'tool-knox-wizard', title: 'KNOX WIZARD TOOL', badge: 'License',
-                items: [
-                    ['Knox Wizard License - 12 Months', 'Minutes', 25.501],
-                    ['Knox Wizard License - 3 Months', 'Minutes', 15.501],
-                    ['Knox Wizard License - 6 Months', 'Minutes', 20.501]
-                ]
-            },
-            {
-                id: 'tool-nico-auth', title: 'NICO AUTH TOOL', badge: 'Auth',
-                items: [['Nico Auth Tool Credit', 'Minutes', 0.834]]
-            },
-            {
-                id: 'tool-pure-unlocker', title: 'Pure Unlocker Pro', badge: 'License',
-                items: [
-                    ['PURE UNLOCKER PRO Activation 12 HRS Standard Rental✅️', 'Minutes', 4.59],
-                    ['PURE UNLOCKER PRO Activation 12 Months Plan✅️', 'Minutes', 17.1],
-                    ['PURE UNLOCKER PRO Activation 3 Months Plan✅️', 'Minutes', 11.1]
-                ]
-            },
-            {
-                id: 'tool-kryptex-auth', title: 'Kryptex Auth', badge: 'Credits',
-                items: [['Kryptex Auth Credit Recharge', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-xfp-source', title: 'Xiaomi Flasher Pro (XFP) { Direct Source }', badge: 'Credits',
-                items: [['Xiaomi Flasher Pro (XFP) - Credit Recharge ( Qcom - MTK - FRP - FDL )', 'Minutes', 0.731]]
-            },
-            {
-                id: 'tool-shell-mdm', title: 'Shell mdm { Direct Source }', badge: 'License',
-                items: [
-                    ['ShellTool - 6 Months (Activación) Instant ✅', 'Minutes', 22.6],
-                    ['ShellTool - 1 Years (Activación) Instant ✅', 'Minutes', 30.6]
-                ]
-            },
-            {
-                id: 'tool-mrprofixer12', title: 'mr pro fixer12', badge: 'Credits',
-                items: [['mrprofixer12 Credit (https://mrprofixer12.com)', 'Minutes', 0.937]]
-            },
-            {
-                id: 'tool-cheap-frp', title: 'Cheap FRP Tool { Direct Source }', badge: 'Credits',
-                items: [['Cheap FRP Tool Credit (https://www.cheapfrp.com)', 'Minutes', 0.876]]
-            },
-            {
-                id: 'tool-opluspro', title: 'OPLUSPRO { Direct Source }', badge: 'OTP',
-                items: [
-                    ['OPLUSPRO TECNO/INFINIX/ITEL LOADER AntiCrack OTP', 'Minutes', 15.15],
-                    ['OPLUSPRO TECNO/INFINIX/ITEL LOADER AUTH FLASH OTP', 'Minutes', 13.5],
-                    ['OplusProLogin Realme OTP', 'Minutes', 10.5],
-                    ['Opluspro Xiaomi FRP ONE CLICK OTP', 'Minutes', 6.6]
-                ]
-            },
-            {
-                id: 'tool-fast-unlocker', title: 'Fast Unlocker Pro { Direct Source }', badge: 'Credits',
-                items: [
-                    ['Fast Unlocker Pro - Credits for Existing user', 'Minutes', 0.582],
-                    ['Fast Unlocker Pro - Credits for new user', 'Minutes', 0.582]
-                ]
-            },
-            {
-                id: 'tool-insfrptool', title: '(INS) INSFRPTOOL REALME { Direct Source }', badge: 'OTP',
-                items: [['(INS) INSFRPTOOL REALME FRP AUTH OTP', 'Minutes', 4.7]]
-            },
-            {
-                id: 'tool-smart-frp', title: 'SMART FRP TOOL CREDIT { Direct Source }', badge: 'Credits',
-                items: [['SMART FRP TOOL CREDIT [ smartfrptool.com ]', 'Minutes', 0.949]]
-            },
-            {
-                id: 'tool-lazy-loader', title: 'LAZY LOADER CREDIT', badge: 'Credits',
-                items: [['LAZY LOADER CREDIT [ home.lazyloader.in ]', 'Minutes', 0.115]]
-            },
-            {
-                id: 'tool-fast-frp', title: 'FAST FRP TOOL', badge: 'Credits',
-                items: [['FAST FRP TOOL Xiaomi FRP Credit Refill - NEW (Existing User)', 'Minutes', 0.968]]
-            },
-            {
-                id: 'tool-moto-alien', title: 'Moto Alien Tool', badge: 'License',
-                items: [
-                    ['Moto Alien Tool 3 Months ✅', 'Minutes', 13.9],
-                    ['Moto Alien Tool 6 Months ✅', 'Minutes', 21.1],
-                    ['Moto Alien Tool 1 Years ✅', 'Minutes', 30.2]
-                ]
-            },
-            {
-                id: 'tool-xiaomifrp-net', title: 'Xiaomifrp.net Auth Tool', badge: 'Xiaomi',
-                items: [['Xiaomi FRP 1 Click Remove Xiaomifrp.net Flash/Frp/Fdl Credit Refill', 'Minutes', 1.082]]
-            },
-            {
-                id: 'tool-idevicepro', title: 'iDevicePro Tool Account Activation', badge: 'License',
-                items: [
-                    ['iDevicePro Tool 3 Month', 'Minutes', 9.1],
-                    ['iDevicePro Tool 6 Month', 'Minutes', 16.1],
-                    ['iDevicePro Tool 12 Month', 'Minutes', 24.9]
-                ]
-            },
-            {
-                id: 'tool-pixel-service', title: 'Pixel Service Tool✅️', badge: 'IMEI',
-                items: [['Pixel Service Tool – Private IMEI Repair Module Activation', 'Minutes', 0.541]]
-            },
-            {
-                id: 'tool-srk-frp', title: 'SRK FRP Tool', badge: 'Credits',
-                items: [['SRK FRP Tool Credit Transfer Instant ✅️', 'Minutes', 0.974]]
-            },
-            {
-                id: 'tool-xiaomi-beast', title: 'Xiaomi Beast Tool', badge: 'Credits',
-                items: [['Xiaomi Beast Refill Credit✅️', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-tmt-pro', title: 'TMT PRO TOOL', badge: 'License',
-                items: [
-                    ['TMT Pro Tool Activation 12 Months - 1 PC', 'Minutes', 45.75],
-                    ['TMT Pro Tool Activation 3 Months - 1 PC', 'Minutes', 25.75],
-                    ['TMT Pro Tool Activation 6 Months - 1 PC', 'Minutes', 35.75]
-                ]
-            },
-            {
-                id: 'tool-mysterio-frp', title: 'MYSTERIO FRP TOOL', badge: 'Credits',
-                items: [['MYSTERIO FRP TOOL CREDIT TRANSFER INSTANT ✅️', 'Minutes', 0.69]]
-            },
-            {
-                id: 'tool-xport-usb', title: 'New XPort USB Server Tool', badge: 'Lifetime',
-                items: [['New XPort USB Server Tool — XportV2Pro Edition Lifetime License (1 PC)', 'Minutes', 3.5]]
-            },
-            {
-                id: 'tool-black-screen', title: 'Client PC Black Screen✅️', badge: 'Lifetime',
-                items: [['Client PC Black Screen Activation (Lifetime)', 'Minutes', 5.4]]
-            },
-            {
-                id: 'tool-lika-tool', title: 'LIKA TOOL ✅️', badge: 'MDM',
-                items: [['LIKA TOOL MDM Bypass Credits (MTK) For (Existing Users)✅️', 'Minutes', 0.803]]
-            },
-            {
-                id: 'tool-sky-auth', title: 'SKY AUTH TOOL', badge: 'Auto API',
-                items: [['SKY AUTH TOOL [ FRP/FLASH CREDIT ] Auto Api Instant ✅️', '1-10 Minutes', 0.876]]
-            },
-            {
-                id: 'tool-oumsegsm', title: 'OumseGsm Tool Pro (OGT)', badge: 'OGT',
-                items: [
-                    ['[EXISTING USER] OumseGsmToolPro - Credits recharge (min 5)', 'Minutes', 0.663],
-                    ['[NEW USER] OumseGsmToolPro - 3 months subscription', 'Minutes', 20],
-                    ['[NEW USER] OumseGsmToolPro - 6 months subscription', 'Minutes', 25.6],
-                    ['[NEW USER] OumseGsmToolPro - 12 months subscription', 'Minutes', 31.7],
-                    ['[NEW USER] OumseGsmToolPro - Credits (min 5)', 'Minutes', 0.67]
-                ]
-            },
-            {
-                id: 'tool-tr-tools-pro', title: 'Tr Tools Pro { Direct Source }', badge: 'License',
-                items: [
-                    ['TR Tools Pro 1 Year Activation - Existing User', 'Minutes', 60.85],
-                    ['TR Tools Pro 1 Year Activation - New User', 'Minutes', 60.95],
-                    ['DF-TOOL UNLOCKS [ SAMSUNG , LG , TCL , WIKO, TINNO ]', 'Minutes', 0],
-                    ['XIAOMI BEAST CREDIT [ xiaomibeast.com ]', 'Minutes', 0.989],
-                    ['Ultimate Auth Tool [Xiaomi - Oppo - OnePlus - Realme] Credits', 'Minutes', 0.989]
-                ]
-            },
-            {
-                id: 'tool-ultra-unlocker', title: 'Ultra Unlocker { Direct Source }', badge: 'Credits',
-                items: [['Ultraauth Tool Server Credit Exiting User', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-easy-firmware', title: 'Firmware Tools Credit', badge: 'Credits',
-                items: [['Easy Firmware Credits Any Quantity (instant)', 'Minutes', 0.824]]
-            },
-            {
-                id: 'tool-smarttool-pro', title: 'SmartTool Pro', badge: 'License',
-                items: [
-                    ['SmartTool Pro 1 Months Activation✅️', 'Minutes', 9.1],
-                    ['SmartTool Pro 12 Months Activation✅️', 'Minutes', 28.1],
-                    ['SmartTool Pro 3 Months Activation✅️', 'Minutes', 15.1],
-                    ['SmartTool Pro 6 Months Activation✅️', 'Minutes', 22.1],
-                    ['SmartTool Pro For 10 Hours Activation✅️', 'Minutes', 3.5]
-                ]
-            },
-            {
-                id: 'tool-kgfrp', title: 'KGFRP Tool', badge: 'Credits',
-                items: [['KGFRP Tool Credits✅️', 'Minutes', 0.905]]
-            },
-            {
-                id: 'tool-octoplus', title: 'Octoplus / Octopus Box { Direct Source }', badge: 'Reset',
-                items: [['HWID Limit Reset for Octoplus Tool', 'Minutes', 9]]
-            },
-            {
-                id: 'tool-knox-pro', title: 'KNOX PRO TOOL', badge: 'Credits',
-                items: [['KNOX PRO TOOL Credit User Knoxmulti.com', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-gsmfirmwareteam', title: 'gsmfirmwareteam', badge: 'Balance',
-                items: [['gsmfirmwareteam Balance Transfer', 'Minutes', 0.752]]
-            },
-            {
-                id: 'tool-frp-killer', title: 'FRP Killer Tool✅️', badge: 'Credits',
-                items: [['FRP Killer Tool Credits For Xiaomi FRP Unlock (Existing User)✅️', 'Minutes', 0.618]]
-            },
-            {
-                id: 'tool-powertoolauth', title: 'Powertoolauth✅️', badge: 'Credits',
-                items: [['Power Tool Auth Transfer (Credits for Existing User)', 'Minutes', 0.917]]
-            },
-            {
-                id: 'tool-apex-multi', title: 'APEX MULTI TOOL✅️', badge: 'Credits',
-                items: [['ApexMultiTool Xiaomi Flash FRP FDL Credits Refill✅️', 'Minutes', 0.779]]
-            },
-            {
-                id: 'tool-mrst-pro', title: 'MRST PRO Tool', badge: 'License',
-                items: [['MRST Pro Tool Activation – 12 Months License', 'Minutes', 25.01]]
-            },
-            {
-                id: 'tool-nexus-frp', title: 'NEXUS FRP Tool', badge: 'Credits',
-                items: [['NEXUS FRP Tool [ Xiaomi FRP Unlock Tool ] Existing Users Only', 'Minutes', 0.928]]
-            },
-            {
-                id: 'tool-global-unlocker', title: 'Global Unlocker Pro', badge: 'Auto API',
-                items: [
-                    ['Global Unlocker Pro unlock/repair/frp - Exist USER [ Auto API ]', 'Minutes', 0.773],
-                    ['Global Unlocker Pro unlock/repair/frp - NEW USER [ Auto API ]', 'Minutes', 0.773]
-                ]
-            },
-            {
-                id: 'tool-motowork', title: 'www.motoworktool.com', badge: 'License',
-                items: [['Moto Work Tool - 1 Year Activation Code DT Pro Tool', 'Minutes', 15.5]]
-            },
-            {
-                id: 'tool-xiaomi-auth', title: 'xiaomi auth tool', badge: 'Credits',
-                items: [
-                    ['Avatar Auth Tool> AAT Credit Any Qnt (AUTH, FRP, FASTBOOT TO EDL)', 'Minutes', 0.701],
-                    ['Xiaomi Pro Tool by Credits For Existing User', 'Minutes', 0.59]
-                ]
-            },
-            {
-                id: 'tool-click-tool', title: 'Click Tool Pro', badge: 'Auto API',
-                items: [
-                    ['Click Tool Pro New Account Credits (min 5) Instant AUTO API', 'Minutes', 0.906],
-                    ['Click Tool Pro Credits Refill Existing User (min 5) AUTO API', 'Minutes', 1.236]
-                ]
-            },
-            {
-                id: 'tool-meow-realme', title: 'RealMe Login Tool OTP Auto Api', badge: 'OTP',
-                items: [['Meow RealMe Login Tool OTP (Realme Rcsm Flashing) | Instant', 'Minutes', 1.133]]
-            },
-            {
-                id: 'tool-xiaomi-king', title: 'Xiaomi king tool', badge: 'Credits',
-                items: [['Xiaomi king tool Tool by Credits for existing user', 'Minutes', 0.721]]
-            },
-            {
-                id: 'tool-givemerom', title: 'Give Me Rom', badge: 'Auto API',
-                items: [['Give Me Rom Credits Any Quantity ✅ INSTANT AUTO API', 'Minutes', 1.3336]]
-            },
-            {
-                id: 'tool-zkeytool', title: 'zkeytool', badge: 'Auto API',
-                items: [['ZKEY SAMSUNG FRP IMEI Tool Credits (1 Device 15 CRD)', 'Minutes', 0.11]]
-            },
-            {
-                id: 'tool-meow-login', title: 'Meow Login Tool', badge: 'OTP',
-                items: [['Meow Tool Realme (Flashing + Reset Frp + Format) Auth Account', 'Minutes', 0.536]]
-            },
-            {
-                id: 'tool-the-magic', title: 'THE MAGIC TOOL', badge: 'MDM',
-                items: [
-                    ['The Magic Tool [IMEI, MDM, Factory Enable, Frp, Unlock] (New User)', 'Minutes', 0.988],
-                    ['The Magic Tool [IMEI, MDM, Factory Enable, Frp, Unlock] (Old User)', 'Minutes', 0.988]
-                ]
-            },
-            {
-                id: 'tool-idm', title: 'Internet Download Manager IDM', badge: 'License',
-                items: [['Internet Download Manager IDM Official Licence (1 Year) 1 PC', 'Minutes', 11.4]]
-            },
-            {
-                id: 'tool-sam-token', title: 'Sam-Token Tool', badge: 'Credits',
-                items: [
-                    ['Sam-Token Tool Credit Transfer For (Existing Users)', 'Minutes', 0.999],
-                    ['Sam-Token Tool Credit Transfer For (New Users)', 'Minutes', 0.999]
-                ]
-            },
-            {
-                id: 'tool-xyno-miflash', title: 'Xyno Miflash Tool', badge: 'Auto API',
-                items: [['Xyno Tool For Xiaomi Credits [FLASH, EDL, FRP & BOOTLOADER]', 'Minutes', 1.112]]
-            },
-            {
-                id: 'tool-guerra-tool', title: 'Guerra Tool', badge: 'Motorola',
-                items: [
-                    ['THE GUERRATOOL MOTOROLA MTK/SPD - NEW USER', 'Minutes', 0.979],
-                    ['THE GUERRATOOL MOTOROLA MTK/SPD - EXISTING USER', 'Minutes', 0.979]
-                ]
-            },
-            {
-                id: 'tool-apple-gmail', title: 'Apple ID & Gmail ID Create New', badge: 'Account',
-                items: [
-                    ['Create New American Gmail With Password', 'Minutes', 0],
-                    ['Account Apple ID USA AUTO API (appstore only)', 'Minutes', 2.85]
-                ]
-            },
-            {
-                id: 'tool-android-root', title: 'Android Root Tool (ART)', badge: 'License',
-                items: [
-                    ['Android Root Tool ART Activation For (1 Year)', 'Minutes', 16.2],
-                    ['Android Root Tool [ART] 6 Months Activation 1 Pc', 'Minutes', 8.8]
-                ]
-            },
-            {
-                id: 'tool-vodafone', title: 'VODAFONE RECHARGE CARD', badge: 'Card',
-                items: [['Vodafone Recharge Card 5QR Instant Reply', 'Minutes', 0.11]]
-            },
-            {
-                id: 'tool-best-unlocker', title: 'Best Unlocker', badge: 'Credits',
-                items: [['Best Unlocker Credit', 'Minutes', 0.12]]
-            },
-            {
-                id: 'tool-windows-keys', title: 'Windows Official Activation Key Services', badge: 'Windows',
-                items: [
-                    ['Microsoft Windows 10/11 Pro OEM Lifetime Activation', 'Minutes', 5.8],
-                    ['Microsoft Windows 10 Professional Genuine License Key – 1 PC Lifetime', 'Minutes', 2.9],
-                    ['Microsoft Windows 11 Professional Genuine License Key – 1 PC Lifetime', 'Minutes', 2.9]
-                ]
-            },
-            {
-                id: 'tool-cerberus-pro', title: 'Cerberus Tool Pro', badge: 'License',
-                items: [
-                    ['Cerberus Tool Pro - 3 Month', 'Minutes', 24.5],
-                    ['Cerberus Tool Pro - 1 Month', 'Minutes', 12.5],
-                    ['Cerberus Credit Refill', 'Minutes', 0.515],
-                    ['Cerberus Tool Pro - 1 Year', 'Minutes', 36.5]
-                ]
-            },
-            {
-                id: 'tool-realme-pro', title: 'Realme Pro Tool', badge: 'OTP',
-                items: [['Realme Pro Tool - Realme MTK QC Pin FRP Reset 1 Click OTP✅️', 'Minutes', 4]]
-            },
-            {
-                id: 'tool-optimus-frp', title: 'Optimus FRP IMEI Tool', badge: 'Credits',
-                items: [['Optimus FRP IMEI Tool Credits For (Existing Users)✅', 'Minutes', 0.886]]
-            },
-            {
-                id: 'tool-king-unlock', title: 'KING Unlock (KINGUNLOCK)', badge: 'Credits',
-                items: [['KING Unlock (KINGUNLOCK) Credits for existing User', 'Minutes', 0.453]]
-            },
-            {
-                id: 'tool-king-tools', title: 'KING TOOLS', badge: 'Credits',
-                items: [['KING TOOLS Transfer Credits to Existing Account (Instant)', 'Minutes', 0.406]]
-            },
-            {
-                id: 'tool-gs-auth', title: 'GS AUTH TOOL XIAOMI CREDIT', badge: 'Xiaomi',
-                items: [['GS AUTH TOOL XIAOMI CREDIT [ gsauthtool.com ]', 'Minutes', 0.989]]
-            },
-            {
-                id: 'tool-galaxy-realme', title: 'GALAXY REALME AUTH FLASH OTP', badge: 'OTP',
-                items: [['GALAXY REALME AUTH FLASH OTP {GRT} (Galaxy-Realme.Com)', 'Minutes', 4.347]]
-            },
-            {
-                id: 'tool-easy-auth', title: 'Easy Auth Tool Realme Auth OTP', badge: 'OTP',
-                items: [['Easy Auth Tool Realme Auth OTP (www.easyauthtool.com)', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-apple-id-random', title: 'APPLE ID (ICLOUD) & GMAIL', badge: 'Account',
-                items: [['APPLE ID (FOR APP STORE) [Random Country]', 'Minutes', 1.85]]
-            },
-            {
-                id: 'tool-ufi-server', title: 'UFI SERVER CREDITS', badge: 'Auto API',
-                items: [['UFI Server Credits (instant) Auto Api ✅', 'Minutes', 0.969]]
-            },
-            {
-                id: 'tool-micpid', title: 'MiCPID Tool', badge: 'Xiaomi',
-                items: [
-                    ['MiCPID Tool 100 Credit Pack (Existing User)', 'Minutes', 0.11],
-                    ['MiCPID Tool 1000 Credit Pack (Existing User)', 'Minutes', 0.11],
-                    ['MiCPID Tool 3000 Credit Pack (Existing User)', 'Minutes', 0.11],
-                    ['MiCPID Tool 500 Credit Pack (Existing User)', 'Minutes', 0.11],
-                    ['MiCPID Tool Credits for Existing User', 'Minutes', 0.11]
-                ]
-            },
-            {
-                id: 'tool-ai-smart', title: 'AI Smart Tools ✅️', badge: 'AI',
-                items: [
-                    ['GPT PRO Tool Activation (6 Months - 1 Pc)', 'Minutes', 27.34],
-                    ['GPT PRO Tool Activation (3 Months - 1 Pc)', 'Minutes', 19.34],
-                    ['GPT PRO Tool Activation (1 Month - 1 Pc)', 'Minutes', 9.639]
-                ]
-            },
-            {
-                id: 'tool-mi-auth-mat', title: 'Mi Auth Tool [MAT] miauthtool.com', badge: 'Xiaomi',
-                items: [
-                    ['Mi Auth Tool QC/MTK v5 v6 EDL/FRP/EFS [Existing User]✅️', 'Minutes', 0.11],
-                    ['Mi Auth Tool QC/MTK v5 v6 EDL/FRP/EFS [New User]✅️', 'Minutes', 0.11]
-                ]
-            },
-            {
-                id: 'tool-mi-cert-online', title: 'Mi Cert Online', badge: 'Auto API',
-                items: [['PEGASUS TOOL AUTO API EXISTING USER [micert.net]✅️', 'Minutes', 0]]
-            },
-            {
-                id: 'tool-capcut-pro', title: 'CapCut Pro Services✅️', badge: 'Design',
-                items: [['CapCut Pro 1 Month - Random Account/Email, Private', 'Minutes', 6.9]]
-            },
-            {
-                id: 'tool-hydra', title: 'Hydra Tool & Credits Online Activation', badge: 'License',
-                items: [
-                    ['Hydra Tool Digital License (12 Months )', 'Minutes', 20],
-                    ['Hydra Tool Digital License (3 Months)', 'Minutes', 8.4],
-                    ['Hydra Tool Digital License (6 Months)', 'Minutes', 12.2],
-                    ['Hydra Pro Activation For Dongle Users', 'Minutes', 31.6],
-                    ['Hydra Tool 10 Credits Pack', 'Minutes', 8.4],
-                    ['Hydra Tool 100 Credits Pack', 'Minutes', 77.6],
-                    ['Hydra Tool 20 Credits Pack', 'Minutes', 16],
-                    ['Hydra Tool 50 Credits Pack', 'Minutes', 39]
-                ]
-            },
-            {
-                id: 'tool-sk-unlocker', title: 'SK.UNLOCKER TOOL', badge: 'License',
-                items: [
-                    ['SK.UNLOCKER Activation Tool [2 YEARS 1 PC] ✅️', 'Minutes', 13.09],
-                    ['SK.UNLOCKER Activation Tool [1 YEAR 1 PC] ✅️', 'Minutes', 25.09],
-                    ['SK.UNLOCKER Activation Tool [3 Months 1 PC] Android Only', 'Minutes', 18.79]
-                ]
-            },
-            {
-                id: 'tool-vpn-wireguard', title: 'VPN WireGuard', badge: 'VPN',
-                items: [['VPN WireGuard USA Premium Unlimited for (1 Year)', 'Minutes', 26.09]]
-            },
-            {
-                id: 'tool-mi-assistant-pro', title: 'Mi Assistant Pro (Xiaomi FRP Remove)', badge: 'Xiaomi',
-                items: [['Mi Assistant Pro - Credit Refill for Existing User', 'Minutes', 0.958]]
-            },
-            {
-                id: 'tool-repair-fix-xiaomi', title: 'Repair-Fix Xiaomi Auth Tool', badge: 'Auto API',
-                items: [['Repair-Fix Xiaomi Auth Tool Credit AUTO API [EXISTING USER]', 'Minutes', 0.515]]
-            },
-            {
-                id: 'tool-mobilesea', title: 'MobileSea', badge: 'License',
-                items: [
-                    ['MobileSea Tool Credit 10 Credit', 'Minutes', 5.717],
-                    ['MobileSea Tool [ 3 Month ] Activation', 'Minutes', 7.947],
-                    ['MobileSea Tool [ 6 Months ] Activation', 'Minutes', 13.4],
-                    ['MobileSea Tool [ 12 Months ] Activation', 'Minutes', 14.9]
-                ]
-            },
-            {
-                id: 'tool-hunter-unlocker', title: 'Hunter Unlocker', badge: 'Credits',
-                items: [
-                    ['Hunter Unlocker [Multi-Brand] Credits for new user', 'Minutes', 0.675],
-                    ['Hunter Unlocker [Multi-Brand] Credits for Existing/Old User', 'Minutes', 0.675]
-                ]
-            },
-            {
-                id: 'tool-furious-gold', title: 'Furious Gold Credits', badge: 'Credits',
-                items: [['Furious gold credit✅', 'Minutes', 0.881]]
-            },
-            {
-                id: 'tool-xiaomi-fire-xft', title: 'Xiaomi Fire Tool XFT', badge: 'Xiaomi',
-                items: [['Xiaomi Fire Tool XFT Credit Any Qnt (AUTH, FRP, EDL)', 'Minutes', 3.283]]
-            },
-            {
-                id: 'tool-mifixpro', title: 'MIFIXPRO', badge: 'Xiaomi',
-                items: [['Xaiomi Fix Pro (MIFIXPRO) TOOL QC/ MTK/ FDL / FRP / EFS Reset', 'Minutes', 1.009]]
-            },
-            {
-                id: 'tool-mworker', title: 'MWorker', badge: 'Credits',
-                items: [['Moto-Key (MWorker-Tool) Unlock / FRP Credits [INSTANT]', 'Minutes', 0.948]]
-            },
-            {
-                id: 'tool-mi-bypass', title: 'MI-Byass MI Byass Tool Credit', badge: 'Credits',
-                items: [
-                    ['MI-Byass Tool Credit (New User)', 'Minutes', 0.659],
-                    ['Mi-Bypass Tool Any Credit (Old and existing User)', 'Minutes', 0.659]
-                ]
-            },
-            {
-                id: 'tool-xfp-tool', title: 'XFP XIAOMI FLASHER PRO Tool', badge: 'Xiaomi',
-                items: [['Xiaomi Flasher Pro ( XFP ) Credit Recharge Existing Users', 'Minutes', 0.721]]
-            },
-            {
-                id: 'tool-x-tool-pro-credit', title: 'X-Tool PRO Credit', badge: 'Credits',
-                items: [['X-Tool PRO Credit Any Qty [Existing Account]', 'Minutes', 0.989]]
-            },
-            {
-                id: 'tool-global-realme-otp', title: 'Global Realme OTP', badge: 'OTP',
-                items: [['Global Realme OTP Tool ✅', 'Minutes', 2.359]]
-            },
-            {
-                id: 'tool-global-frp-realme', title: 'Global Frp Tool Realme', badge: 'Realme',
-                items: [['Global Frp Tool Realme 1 Click FRP Unlock Credit', 'Minutes', 0.958]]
-            },
-            {
-                id: 'tool-unlockservicetool', title: 'UnlockServiceTool Credits', badge: 'Credits',
-                items: [['UnlockServiceTool Credits Multi-Brand MTK SPD QC', 'Minutes', 0.927]]
-            },
-            {
-                id: 'tool-realmekey', title: 'RealmeKey', badge: 'API',
-                items: [['RealmeKey Xiaomi Mi Assistant Frp Credits 24x7 Api', 'Minutes', 0.587]]
-            },
-            {
-                id: 'tool-moto-king-pro', title: 'Moto King Pro { Direct Source }', badge: 'License',
-                items: [
-                    ['MOTOKINGPRO RENTAL 72H 1PC', 'Minutes', 8.4],
-                    ['MOTOKINGPRO 12 MONTH 1PC', 'Minutes', 29.49],
-                    ['MOTOKINGPRO 6 MONTH 1PC', 'Minutes', 17.499],
-                    ['MOTOKINGPRO 3 MONTH 1PC', 'Minutes', 12]
-                ]
-            },
-            {
-                id: 'tool-kgfix', title: 'KGFIX Tool { Direct Source }', badge: 'License',
-                items: [
-                    ['KGFixTool - Activation 12 Month', 'Minutes', 26.89],
-                    ['KGFixTool - Activation 6 Month', 'Minutes', 18.89],
-                    ['KGFixTool - Activation 3 Month', 'Minutes', 15.7],
-                    ['Kgfix tool credits', 'Minutes', 9.6]
-                ]
-            },
-            {
-                id: 'tool-furious-gold-direct', title: 'Furious Gold { Direct Source }', badge: 'Credits',
-                items: [['Furious Gold Credits', 'Minutes', 0.901]]
-            },
-            {
-                id: 'tool-auth-flash-direct', title: 'Auth Flash Tool { Direct Source }', badge: 'Auth',
-                items: [
-                    ['AuthFlash Tool (AFT) Add Credit - Existing User', 'Minutes', 0],
-                    ['AuthFlash Tool (AFT) Create New User', 'Minutes', 0]
-                ]
-            },
-            {
-                id: 'tool-ameer', title: 'Ameer Tool { Direct Source }', badge: 'Hardware',
-                items: [
-                    ['Ameer Tool (Hardware Tool) [1 PC - 1 Year Renew Only]', 'Minutes', 26.8],
-                    ['Ameer Tool Activation 1 Pc 12 Months [Hardware Tool]', 'Minutes', 71.8],
-                    ['Ameer Tool Activation 1 Pc 6 Months [Hardware Tool]', 'Minutes', 40.9],
-                    ['Ameer Tool Activation 1 Pc 3 Months [Hardware Tool]', 'Minutes', 21.8]
-                ]
-            },
-            {
-                id: 'tool-zkey-direct', title: 'Zkey Tool { Direct Source }', badge: 'FRP',
-                items: [['ZKey Client Tool - FRP Samsung Instant With IMEI', 'Minutes', 0.876]]
-            },
-            {
-                id: 'tool-micpid-direct', title: 'MiCPID Tool { Direct Source }', badge: 'Xiaomi',
-                items: [['MiCPID Tool Credits for Existing User', 'Minutes', 0.948]]
-            },
-            {
-                id: 'tool-magic-guerra-direct', title: 'The Magic Tool | GUERRA TOOL { Direct Source }', badge: 'Motorola',
-                items: [
-                    ['Guerratool Motorola MTK/SPD - EXISTING USER', 'Minutes', 0.958],
-                    ['The Magic tool Motorola - EXISTING USER', 'Minutes', 0],
-                    ['The Magic tool Motorola - NEW USER', 'Minutes', 0]
-                ]
-            },
-            {
-                id: 'tool-z3x', title: 'Z3X Services { Direct Source }', badge: 'Credits',
-                items: [
-                    ['Z3x Unlock Credits Pack 300 Pack', 'Minutes', 31.501],
-                    ['z3x Unlock Credits Pack of 500 Credits', 'Minutes', 52.0005],
-                    ['z3x Unlock Refill Credits', 'Minutes', 0.114]
-                ]
-            },
-            {
-                id: 'tool-canva-pro', title: 'Canva Tool Activation', badge: 'Design',
-                items: [
-                    ['Canva Pro For (3 Months) Best Graphic Design Tool/Android APP✅️', 'Minutes', 2.1],
-                    ['Canva Pro For (6 Months) Best Graphic Design Tool/Android APP✅️', 'Minutes', 2.7999],
-                    ['Canva Pro For (1 Month) Best Graphic Design Tool/Android APP✅️', 'Minutes', 1.6],
-                    ['Canva Pro For (1 Year) Best Graphic Design Tool/Android APP✅️', 'Minutes', 3.6999]
-                ]
-            },
-            {
-                id: 'tool-pubg', title: 'Pubg Game Credits DIRECT TOP UP [ UC ] OFFICIAL', badge: 'Gaming',
-                items: [
-                    ['PUBG Mobile 60 UC [ DIRECT TOP-UP ]', 'Minutes', 0.948],
-                    ['Pubg Mobile 300 OR 300 + 25 UC [ DIRECT TOP-UP ]', 'Minutes', 4.9],
-                    ['PUBG Mobile 600 OR 600 + 60 UC [ DIRECT TOP-UP ]', 'Minutes', 9.6],
-                    ['PUBG Mobile 1500 OR 1500 +300 UC [ DIRECT TOP-UP ]', 'Minutes', 24.5]
-                ]
-            },
-            {
-                id: 'tool-alien-licenses', title: 'Alien Tool Licenses', badge: 'License',
-                items: [
-                    ['Alien Tool 3 Months', 'Minutes', 13.5],
-                    ['Alien Tool 6 Months', 'Minutes', 19.5],
-                    ['Alien Tool 1 Year', 'Minutes', 29.6],
-                    ['Alien Tool Credits', 'Minutes', 1.03]
-                ]
-            },
-            {
-                id: 'tool-usb-redirector', title: 'USB Redirector Technician Edition { Direct Source }', badge: 'Direct',
-                items: [['usb redirector technician edition', 'Minutes', 0]]
-            }
+            { id: 'tool-uat-pro-api', title: 'UAT PRO API', badge: 'Auto API', items: [['Uat PRO Renew (1-year)', 'Minutes', 15.6], ['Uat PRO Activate/Renew (6-months)', 'Minutes', 15.6], ['Uat PRO Activate/Renew (3-months)', 'Minutes', 8.55], ['Uat PRO Activate (1-year)', 'Minutes', 30.6], ['Uat PRO Activate (2-years)', 'Minutes', 50.6], ['Uat PRO Renew (2-years)', 'Minutes', 40.6]] },
+            { id: 'tool-rental-server-1', title: 'TOOL RENTAL ◼ SERVER 1 ✅', badge: 'Rental', items: [['CERBERUS PRO TOOL - RENT-{ Auto Username + Password = [Time: ☛ 6 Hours }', 'Minutes', 1.6], ['DFT Pro Tool Rent (Login + Password) [Time: 45 Hours]', '1-5 Minutes', 1.1], ['MOTOKINGPRO RENTAL 24H 1PC', '1-10 Minutes', 3.9]] },
+            { id: 'tool-anonymous', title: 'Anonymous TOOL', badge: 'Auto API', items: [['Anonymous TOOL AUTO API EXISTING USER', 'Minutes', 0.294]] },
+            { id: 'tool-infinity-ios', title: 'Infinity IOS Credits ✅ Official reseller', badge: 'Credits', items: [['Infinity Online Service (IOS) - 10 Credits', 'Minutes', 2.608], ['Infinity Online Service (IOS) - 100 Credits', 'Minutes', 26.5], ['Infinity Online Service (IOS) - 200 Credits', 'Minutes', 52.5], ['Infinity Online Service (IOS) - 5 Credits', 'Minutes', 1.6], ['Infinity Online Service (IOS) - 50 Credits', 'Minutes', 13.5], ['Infinity Online Service (IOS) - 250 Credits', 'Minutes', 65.5], ['Infinity Online Service (IOS) - 150 Credits', 'Minutes', 39.5], ['Infinity Online Service (IOS) - 75 Credits', 'Minutes', 20], ['Infinity Online Service (IOS) - 25 Credits', 'Minutes', 6.9], ['Infinity Online Service (IOS) - 40 Credits', 'Minutes', 10.9], ['Infinity Online Service (IOS) - 20 Credits', 'Minutes', 5.6], ['Infinity Online Service (IOS) - 500 Credits', 'Minutes', 130.5]] },
+            { id: 'tool-dft-pro-rent', title: 'DFT Pro Rent', badge: 'Rental', items: [['DFT Pro Tool Rent (Login + Password) [Time: 45 Hours]', 'Minutes', 1.2]] },
+            { id: 'tool-cerberus-rent', title: 'CERBERUS PRO TOOL - RENT', badge: 'Rental', items: [['CERBERUS PRO TOOL - RENT-{ Auto Username + Password = [Time: ☛ 6 Hours }', 'Minutes', 1.6]] },
+            { id: 'tool-xiaomi-service', title: 'xiaomiservicetool', badge: 'Credits', items: [['Xiaomi Service Tool AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit', 'Minutes', 0.942]] },
+            { id: 'tool-pulsarunlock', title: 'Service Group', badge: 'Credits', items: [['Add credits to Pulsarunlock user', 'Minutes', 1.0301]] },
+            { id: 'tool-ultra-auth', title: 'Ultra Auth Tool', badge: 'Auth', items: [['Ultra auth Tool (UAT) QC/ MTK/ FDL / FRP Reset All Operation Support [Existing User]', 'Minutes', 0.927]] },
+            { id: 'tool-best-frp', title: 'BEST FRP TOOL', badge: 'FRP', items: [['BEST FRP TOOL Flash/EFS/Mi Cloud Credit', 'Minutes', 0.927]] },
+            { id: 'tool-w2r-schematic', title: 'W2R Solutions Schematic', badge: 'License', items: [['W2R Schematic Activation – 1 Year [1 PC]', 'Minutes', 18.191], ['W2R Schematic Activation – 1 Year [3 PC]', 'Minutes', 46.377], ['W2R Schematic Activation – 1 Year [2 PC]', 'Minutes', 33.6], ['W2R Schematic Activation – 2 Years [1 PC]', 'Minutes', 33.6], ['W2R Schematic Activation – 3 Years [1 PC]', 'Minutes', 48.7]] },
+            { id: 'tool-bmt-pro', title: 'BMT Pro License', badge: 'License', items: [['BMT-USB Redirector Technician Edition 1 Month Activation', 'Minutes', 4.7], ['BMT Pro Credits [Existing Users]', 'Minutes', 0.958], ['BMT Pro License 1 Years [ New & Renew ] Bypass iCloud / MDM / FMI OFF / Repair CFG', 'Minutes', 51.7]] },
+            { id: 'tool-novafix', title: 'NovaFixTool✅️', badge: 'License', items: [['NOVA FIX TOOL Activation [3 Months - 1 Pc]', 'Minutes', 9]] },
+            { id: 'tool-br-frp', title: 'BR FRP TOOL✅️', badge: 'Credits', items: [['BR FRP TOOL Xiaomi FRP Credit Refill - Any Quantity Instant✅️', 'Minutes', 0.906]] },
+            { id: 'tool-bootblast', title: 'bootblast Diagnose Tool', badge: 'Credits', items: [['bootblast Diagnose Tool Credits [25 Credits]✅️', 'Minutes', 16.99], ['bootblast Diagnose Tool Credits [10 Credits]✅️', 'Minutes', 10.89]] },
+            { id: 'tool-umt-online', title: 'UMT Online Tool', badge: 'License', items: [['UMTv2 Online - 1 Year Activation', '1-5 Minutes', 19.35], ['UMTv2 Online - 1 Year x 2 PCs', 'Minutes', 36.85], ['UMTv2 Online - 6 Months Activation', 'Minutes', 10.35], ['UMTv2 Online - 6 Month x 2 PC', 'Minutes', 20.35], ['UMTv2 Online - 3 Months Activation', 'Minutes', 7.25], ['UMTv2 Online - 3 Month x 2 PC', 'Minutes', 12.85]] },
+            { id: 'tool-satrix', title: 'SatrixTool✅️', badge: 'Credits', items: [['SatrixTool Refill Credits [ Exiting User ] Samsung Network Unlock✅️', 'Minutes', 0.834]] },
+            { id: 'tool-motounlock', title: 'MotoUnlock Tool ( Official Distirbutor )✅️', badge: 'Official', items: [['MotoUnlockTool FRP,MDM,Bootloader Unlock,Dual Imei,CPID,Network Unlock,Flash [New User]', 'Minutes', 1.179], ['MotoUnlockTool FRP,MDM,Bootloader Unlock,Dual Imei,CPID,Network Unlock,Flash [Existing User]', 'Minutes', 1.179]] },
+            { id: 'tool-mrprofixer', title: 'MRPROFIXER AUTH TOOL', badge: 'Auth', items: [['MRPROFIXER AUTH TOOL', 'Minutes', 0.989]] },
+            { id: 'tool-gold-unlocker', title: 'Gold-Unlocker Xiaomi', badge: 'Xiaomi', items: [['Gold-Unlocker Xiaomi FRP Credit [ Existing User]', 'Minutes', 0]] },
+            { id: 'tool-moto-key', title: 'MOTO-KEY MWORKER TOOL', badge: 'Credits', items: [['[MWorker-Tool] Moto-Key Credits', 'Minutes', 0.989]] },
+            { id: 'tool-tira-unlocker', title: 'Tira Unlocker', badge: 'Credits', items: [['Tira unlocker [ Samsung + LG + XIAOMI + Alcatel + TINNO + Google + Vivo + Realme + MOTO ] Existing user', 'Minutes', 0.628], ['Tira unlocker [ Samsung + LG + XIAOMI + Alcatel + TINNO + Google + Vivo + Realme + MOTO ] new user [ Auto API ]', 'Minutes', 0.628]] },
+            { id: 'tool-knoxvanguard', title: 'Knoxvanguard.app', badge: 'KG Bypass', items: [['MG Unlocker Pro Samsung KG Bypass Instant Code [ kg.mgunlocker.com ]', 'Minutes', 1.25], ['Knoxvanguard.app - Bypass KG Samsung APP - No Refund', 'Minutes', 0.886], ['Knoxvanguard.app - Bypass KG Samsung APP - No Refund', 'Minutes', 0.844], ['KNOX.MX PRO ✅ KG Bypass | Instant ⚡ [ knoxmx.pro ]', 'Minutes', 0.833]] },
+            { id: 'tool-trantools', title: 'trantools✅️', badge: 'Credits', items: [['TranTools Credits Refill✅️', 'Minutes', 0.968]] },
+            { id: 'tool-android-master', title: 'Android Master Tool ✅️', badge: 'License', items: [['Android Master Tool Starter Plan 3 months', 'Minutes', 13.1], ['Android Master Tool Professional Plan 6 months', 'Minutes', 20.6], ['Android Master Tool Enterprise Plan - 12 months', 'Minutes', 28.2]] },
+            { id: 'tool-movilfixkg', title: 'Movilfixkg.store', badge: 'KG Guard', items: [['Movilfixkg.store - KG GUARD', 'Minutes', 1]] },
+            { id: 'tool-mg-unlocker', title: 'MG Unlocker Pro✅️', badge: 'License', items: [['MG Unlocker Pro - Premium Package 1 Year', 'Minutes', 51.809], ['MG Unlocker Credit refill', 'Minutes', 0.948]] },
+            { id: 'tool-auth-flash', title: 'Auth Flash Tool ✅️', badge: 'Auth', items: [['authflash.com AFT Xiaomi Auth Flash Credits - Refill To Old Account', 'Minutes', 0.751], ['Auth Flash Pro Tool ( AFT PRO ) New Account Credit', 'Minutes', 0.751]] },
+            { id: 'tool-ts-tool', title: 'TS TOOL - DISTRIBUIDOR', badge: 'License', items: [['Ts Tool 6 Months Activation', 'Minutes', 0]] },
+            { id: 'tool-license-key-office', title: 'License key (Windows / Office)', badge: 'Office', items: [['Microsoft Office 2021 Professional Plus - Genuine Bind License Key 1 PC Life Time', 'Minutes', 8.4], ['Microsoft Office 2016 Professional Plus - Genuine Bind License Key 1 PC Life Time ✅', 'Minutes', 4.4], ['Microsoft Office 2019 Professional Plus - Genuine Bind License Key 1 PC Life Time ✅', 'Minutes', 4.3], ['Microsoft 365 Education Advanced – 5 Devices, 100GB OneDrive', 'Minutes', 2], ['Microsoft Office 365 [ Genuine Account ] Only Android / iOS ✅', 'Minutes', 3.1], ['Microsoft Office 365 [ Genuine Account ] Windows / macOS / Android / iOS + 100GB OneDrive ✅', 'Minutes', 3.2], ['Microsoft Office 365 Professional Plus Genuine Account - Online A3 ✅', 'Minutes', 3.2], ['Microsoft Office 2021 PHONE KEY - 1 PC ✅', 'Minutes', 5.7], ['Microsoft Office 2021 Professional Plus ONLINE KEY - 1 PC', 'Minutes', 18.2], ['Microsoft Office 2010 Professional Plus ONLINE KEY - 1 PC', 'Minutes', 4.7], ['Microsoft Office 2016 Professional Plus ONLINE KEY - 1 PC✅', 'Minutes', 9.2], ['Microsoft Office 2019 Professional Plus ONLINE KEY - 1 PC✅', 'Minutes', 11.3]] },
+            { id: 'tool-gsmkg', title: 'GsmKgtool✅️', badge: 'License', items: [['Gsmkg Tool ( Activation 6 Month )', 'Minutes', 30.97], ['Gsmkg Tool ( Activation 12 Month )', 'Minutes', 40.914]] },
+            { id: 'tool-extra-tool', title: 'Extra-Tool', badge: 'Account', items: [['Extra-Tool Create New User', 'Minutes', 0.845], ['Extra-Tool Transfer User', 'Minutes', 0.845]] },
+            { id: 'tool-xiaomi-frp-pro', title: 'Xiaomi FRP Tool ( Official Distirbutor )✅️', badge: 'Auto API', items: [['Xiaomi FRPTooIPRO AUTO API', 'Minutes', 1.056]] },
+            { id: 'tool-global-realme', title: 'Global Realme Tool ( Official Distirbutor )✅️', badge: 'OTP', items: [['Global Realme OTP Tool ✅', 'Minutes', 0]] },
+            { id: 'tool-m-pro', title: 'M-PRO TOOL ( Official Main Distributor )✅️', badge: 'Xiaomi', items: [['M-PRO TOOL FRP| FDL | UBL | FLASH [Old/Existing Users] Credit ✅️', 'Minutes', 0.979], ['M-PRO TOOL [New User Registration] ⚡️', 'Minutes', 0.979]] },
+            { id: 'tool-matauth', title: 'Matauth Tool Official Distirbutor ✅️', badge: 'Auto API', items: [['MAT AUTH TOOL AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit', 'Minutes', 0.168]] },
+            { id: 'tool-xiaomi-fix-pro', title: 'XIAOMI FIX PRO AUTH TOOL ✅️', badge: 'Auth', items: [['Xaiomi Fix Pro Tool QC/ MTK/ FDL / FRP / EFS Reset [ Existing User ]', 'Minutes', 0.927]] },
+            { id: 'tool-mesallah', title: 'Mesallah Hardware Tool', badge: 'Hardware', items: [['Mesallah Hardware Tool (مسلة) [1 PC 1 Mobile 12 Months]', 'Minutes', 17.09]] },
+            { id: 'tool-mobiledit', title: 'MOBILedit Ultra', badge: 'License', items: [['Mobiledit Ultra 9.8 Tool 1 Year Activation (1 PC)✅️', 'Minutes', 6.7]] },
+            { id: 'tool-realmefix', title: 'RealmeFix Tools MTK+Qualcomm', badge: 'Auto API', items: [['RealmeFix Realme (O+ Support) Auto Api ✅️', 'Minutes', 0]] },
+            { id: 'tool-zenauth', title: 'zenauthtool', badge: 'Auth', items: [['Zen Auth Tool Flash/EFS/Mi Cloud Credit ✅️', 'Minutes', 0.979]] },
+            { id: 'tool-penguinmulti', title: 'PENGUINEMULTI TOOL✅️', badge: 'Credits', items: [['Penguin Multi tool Credits Recharge', 'Minutes', 0.876]] },
+            { id: 'tool-card-visit', title: 'card-visit.net', badge: 'License', items: [['Card-Visit.Net License 2 Year Active/Renew', 'Minutes', 14.899], ['Card-Visit.Net License 1 Year Active/Renew', 'Minutes', 9.799], ['Card-Visit.Net License 6 Months Active/Renew', 'Minutes', 6.399], ['Card-Visit.Net License 3 Months Active/Renew', 'Minutes', 4.249]] },
+            { id: 'tool-authflasher', title: 'AuthFlasher-Tool', badge: 'Realme', items: [['Authflasher RealmeFix Realme (O+ Support)1✅️', 'Minutes', 1.65]] },
+            { id: 'tool-goldxiaomi', title: 'goldxiaomitool', badge: 'Credits', items: [['Gold Xiaomi Auth Tool Recharge Credit (existing user)', 'Minutes', 0.567]] },
+            { id: 'tool-anytool', title: 'Anytool Xiaomi', badge: 'Auto API', items: [['O+Support Realme OneClick Otp (Qlm+Mtk)', 'Minutes', 5.59], ['Anytool AUTO API EXISTING USER For Xiaomi Flash/Frp/Fdl Credit )✅️', 'Minutes', 0.718]] },
+            { id: 'tool-gapro', title: 'GAPro Login Tool [ Realme-OnePlus-Oppo]', badge: 'OTP', items: [['GA Pro Tool Any Quantity Credits (1Phone= 1 Credits)', 'Minutes', 1.195], ['GAPro Login Tool - Realme RCSM OTP (Flash AUTH)', 'Minutes', 2], ['GAPro Login Tool - Oneplus OTP (Flash AUTH)', 'Minutes', 17.1]] },
+            { id: 'tool-pixelunlock', title: 'PixelUnlock Tool', badge: 'Pixel', items: [['Pixel Unlock Tool Credits ( All Google Pixel )✅️', 'Minutes', 0]] },
+            { id: 'tool-x-tool-pro', title: 'X-TOOL PRO', badge: 'Auto API', items: [['X-TOOL PRO AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit✅️', 'Minutes', 0.989]] },
+            { id: 'tool-chatgpt', title: 'ChatGPT', badge: 'AI', items: [['ChatGPT Plus 1 Month - Random Account/Email, Private | All Countries', 'Minutes', 18.399]] },
+            { id: 'tool-krdt', title: 'KRDT Utility Pro', badge: 'License', items: [['KRDT Utility Pro Tool 3 Months Activation✅️', 'Minutes', 0], ['KRDT Utility Pro Tool 6 Months Activation✅️', 'Minutes', 20.199], ['KRDT Utility Pro Tool 1 Year Activation✅️', 'Minutes', 33.199]] },
+            { id: 'tool-zxw', title: 'Zxw Hardware Tools Online Activation ✅', badge: 'Hardware', items: [['ZXW 1 Year Online Account Activation [ INSTANT]', 'Minutes', 45.08]] },
+            { id: 'tool-hello-firmware', title: 'Hello-Firmware (Package & Credit) ✅', badge: 'Firmware', items: [['Hello-Firmware - Package - 1 Year Ultra Premium [Password Access] ✅', 'Minutes', 53.7], ['Hello-Firmware - Package - 1 Year HF Fan Edition Pack [Password Access] ✅', 'Minutes', 66.4], ['Hello-Firmware - Package - 1 Year Premium User [Password Access] ✅', 'Minutes', 40.4], ['Hello-Firmware - Package - 1. ONE Premium File ✅', 'Minutes', 4.25], ['Hello-Firmware - Package - 3 Month. Silver [No Password] ✅', 'Minutes', 14.2], ['Hello-Firmware - Package - 6 Month Gold User [Password Access] ✅', 'Minutes', 23.95]] },
+            { id: 'tool-key-tool', title: 'KEY-TOOL ( Official Reseller )✅️', badge: 'Credits', items: [['KEY-Tool [ Coolpad,LG,Motorola,OnePlus,Samsung,ZTE ] Credits Existing user', 'Minutes', 0.7]] },
+            { id: 'tool-frp-tool-pro', title: 'FRP TooL PRO ( Official Distirbutor )✅️', badge: 'Auto API', items: [['FRPToolPRO Credits AUTO API Instant ✅️', 'Minutes', 1.02]] },
+            { id: 'tool-o-plus-support', title: 'O+ Support Tool ( Official Reseller )✅️', badge: 'OTP', items: [['O+Support Realme Flash Otp (No Need imei ) TOOL V4.00✔️', 'Minutes', 6], ['O+Support TECNO/INFINIX/ITEL AntiCrack LOADER', 'Minutes', 0]] },
+            { id: 'tool-gsm-theme', title: 'GSM Theme UNLOCKING WEB SERVICE ✅', badge: 'Script', items: [['GSM Theme Unlocking Script – Lifetime Activation', 'Minutes', 86], ['GSM Theme Script Activation 1 Year Full Setup', 'Minutes', 0], ['GSM Theme Unlocking Script – Renew (1 Year)', 'Minutes', 76], ['GSM Pay 1 Year Activation Code', 'Minutes', 70.6]] },
+            { id: 'tool-xiaomipaid', title: 'XiaomiPaid Tool ( Official Distirbutor )✅️', badge: 'OTP', items: [['XiaomiPaid EXISTING USER Frp, Fdl, V6 Credit✅️', 'Minutes', 0], ['Xaomi Paid REALME OTP GENERATE', 'Minutes', 1.03], ['Xaomi Paid ONEPLUS OTP GENERATE', 'Minutes', 0]] },
+            { id: 'tool-zhizhen', title: 'Zhizhen Schematics Tool Official ✅️', badge: 'Schematic', items: [['Zhizhen Schematics Activation (1 User / 3 Months)', 'Minutes', 4.889], ['Zhizhen Schematics Activation (1 User / 12 Months)', 'Minutes', 15.3], ['Zhizhen Schematics Activation (1 User / 6 Months)', 'Minutes', 8.6]] },
+            { id: 'tool-a2z-frp', title: 'A2Z FRP TOOL', badge: 'Auto API', items: [['A2Z-FRP AUTO API EXISTING USER Flash/EFS/Mi Cloud Credit✅️', 'Minutes', 1]] },
+            { id: 'tool-onlinefrp', title: 'OnlineFRP Tool', badge: 'Credits', items: [['OnlineFRPTool OFT Existing Credits Transfer ✅️', 'Minutes', 1.082]] },
+            { id: 'tool-fire-frp', title: 'Fire FRP Tool✅️', badge: 'Xiaomi', items: [['Fire FRP Tool Credits For Xiaomi FRP Unlock & FDL Auth (Existing User)✅️', 'Minutes', 0.567]] },
+            { id: 'tool-eaglemulti', title: 'Eaglemultitool { Direct Source }', badge: 'Credits', items: [['Eagle Multi Tool Credit [ SAMSUNG + Nokia HMD + OPPO + Realme + OnePlus ]', 'Minutes', 0.721]] },
+            { id: 'tool-emmc-ufs', title: 'EMMC-UFS', badge: 'License', items: [['EMMC-UFS Tool Activation 3 Month', 'Minutes', 15.499], ['EMMC-UFS Tool Activation 1 year', 'Minutes', 45.59], ['EMMC-UFS Tool Activation 6 Month', 'Minutes', 25.599]] },
+            { id: 'tool-galaxy-multi', title: 'Galaxy Multi Tool ( GMT TOOL )', badge: 'License', items: [['Galaxy Multi Tool - 3 Months', 'Minutes', 12.5], ['Galaxy Multi Tool 1 Year', 'Minutes', 21.5], ['Galaxy Multi Tool (GMT) Credits [Transfer to Existing User]', 'Minutes', 0.773]] },
+            { id: 'tool-infinity-best3', title: 'Infinity [BEST3]', badge: 'Digital', items: [['Infinity [BEST3] Online / Digital (24 Hours)', 'Minutes', 4.9], ['Infinity [BEST3] Online / Digital (1 Week)', 'Minutes', 7.6]] },
+            { id: 'tool-rft-loader', title: 'RFT Loader ✅ Official distributor', badge: 'OTP', items: [['RFT Loader - Realme Auth Flash + One Click FRP Tool OTP', 'Minutes', 5.5], ['RFT Loader - Xiaomi FRP Auth OTP', 'Minutes', 10.8], ['RFT Loader Credits [Existing User]', 'Minutes', 0.984]] },
+            { id: 'tool-knox-wizard', title: 'KNOX WIZARD TOOL', badge: 'License', items: [['Knox Wizard License - 12 Months', 'Minutes', 25.501], ['Knox Wizard License - 3 Months', 'Minutes', 15.501], ['Knox Wizard License - 6 Months', 'Minutes', 20.501]] },
+            { id: 'tool-nico-auth', title: 'NICO AUTH TOOL', badge: 'Auth', items: [['Nico Auth Tool Credit', 'Minutes', 0.834]] },
+            { id: 'tool-pure-unlocker', title: 'Pure Unlocker Pro', badge: 'License', items: [['PURE UNLOCKER PRO Activation 12 HRS Standard Rental✅️', 'Minutes', 4.59], ['PURE UNLOCKER PRO Activation 12 Months Plan✅️', 'Minutes', 17.1], ['PURE UNLOCKER PRO Activation 3 Months Plan✅️', 'Minutes', 11.1]] },
+            { id: 'tool-kryptex-auth', title: 'Kryptex Auth', badge: 'Credits', items: [['Kryptex Auth Credit Recharge', 'Minutes', 0.927]] },
+            { id: 'tool-xfp-source', title: 'Xiaomi Flasher Pro (XFP) { Direct Source }', badge: 'Credits', items: [['Xiaomi Flasher Pro (XFP) - Credit Recharge ( Qcom - MTK - FRP - FDL )', 'Minutes', 0.731]] },
+            { id: 'tool-shell-mdm', title: 'Shell mdm { Direct Source }', badge: 'License', items: [['ShellTool - 6 Months (Activación) Instant ✅', 'Minutes', 22.6], ['ShellTool - 1 Years (Activación) Instant ✅', 'Minutes', 30.6]] },
+            { id: 'tool-mrprofixer12', title: 'mr pro fixer12', badge: 'Credits', items: [['mrprofixer12 Credit (https://mrprofixer12.com)', 'Minutes', 0.937]] },
+            { id: 'tool-cheap-frp', title: 'Cheap FRP Tool { Direct Source }', badge: 'Credits', items: [['Cheap FRP Tool Credit (https://www.cheapfrp.com)', 'Minutes', 0.876]] },
+            { id: 'tool-opluspro', title: 'OPLUSPRO { Direct Source }', badge: 'OTP', items: [['OPLUSPRO TECNO/INFINIX/ITEL LOADER AntiCrack OTP', 'Minutes', 15.15], ['OPLUSPRO TECNO/INFINIX/ITEL LOADER AUTH FLASH OTP', 'Minutes', 13.5], ['OplusProLogin Realme OTP', 'Minutes', 10.5], ['Opluspro Xiaomi FRP ONE CLICK OTP', 'Minutes', 6.6]] },
+            { id: 'tool-fast-unlocker', title: 'Fast Unlocker Pro { Direct Source }', badge: 'Credits', items: [['Fast Unlocker Pro - Credits for Existing user', 'Minutes', 0.582], ['Fast Unlocker Pro - Credits for new user', 'Minutes', 0.582]] },
+            { id: 'tool-insfrptool', title: '(INS) INSFRPTOOL REALME { Direct Source }', badge: 'OTP', items: [['(INS) INSFRPTOOL REALME FRP AUTH OTP', 'Minutes', 4.7]] },
+            { id: 'tool-smart-frp', title: 'SMART FRP TOOL CREDIT { Direct Source }', badge: 'Credits', items: [['SMART FRP TOOL CREDIT [ smartfrptool.com ]', 'Minutes', 0.949]] },
+            { id: 'tool-lazy-loader', title: 'LAZY LOADER CREDIT', badge: 'Credits', items: [['LAZY LOADER CREDIT [ home.lazyloader.in ]', 'Minutes', 0.115]] },
+            { id: 'tool-fast-frp', title: 'FAST FRP TOOL', badge: 'Credits', items: [['FAST FRP TOOL Xiaomi FRP Credit Refill - NEW (Existing User)', 'Minutes', 0.968]] },
+            { id: 'tool-moto-alien', title: 'Moto Alien Tool', badge: 'License', items: [['Moto Alien Tool 3 Months ✅', 'Minutes', 13.9], ['Moto Alien Tool 6 Months ✅', 'Minutes', 21.1], ['Moto Alien Tool 1 Years ✅', 'Minutes', 30.2]] },
+            { id: 'tool-xiaomifrp-net', title: 'Xiaomifrp.net Auth Tool', badge: 'Xiaomi', items: [['Xiaomi FRP 1 Click Remove Xiaomifrp.net Flash/Frp/Fdl Credit Refill', 'Minutes', 1.082]] },
+            { id: 'tool-idevicepro', title: 'iDevicePro Tool Account Activation', badge: 'License', items: [['iDevicePro Tool 3 Month', 'Minutes', 9.1], ['iDevicePro Tool 6 Month', 'Minutes', 16.1], ['iDevicePro Tool 12 Month', 'Minutes', 24.9]] },
+            { id: 'tool-pixel-service', title: 'Pixel Service Tool✅️', badge: 'IMEI', items: [['Pixel Service Tool – Private IMEI Repair Module Activation', 'Minutes', 0.541]] },
+            { id: 'tool-srk-frp', title: 'SRK FRP Tool', badge: 'Credits', items: [['SRK FRP Tool Credit Transfer Instant ✅️', 'Minutes', 0.974]] },
+            { id: 'tool-xiaomi-beast', title: 'Xiaomi Beast Tool', badge: 'Credits', items: [['Xiaomi Beast Refill Credit✅️', 'Minutes', 0]] },
+            { id: 'tool-tmt-pro', title: 'TMT PRO TOOL', badge: 'License', items: [['TMT Pro Tool Activation 12 Months - 1 PC', 'Minutes', 45.75], ['TMT Pro Tool Activation 3 Months - 1 PC', 'Minutes', 25.75], ['TMT Pro Tool Activation 6 Months - 1 PC', 'Minutes', 35.75]] },
+            { id: 'tool-mysterio-frp', title: 'MYSTERIO FRP TOOL', badge: 'Credits', items: [['MYSTERIO FRP TOOL CREDIT TRANSFER INSTANT ✅️', 'Minutes', 0.69]] },
+            { id: 'tool-xport-usb', title: 'New XPort USB Server Tool', badge: 'Lifetime', items: [['New XPort USB Server Tool — XportV2Pro Edition Lifetime License (1 PC)', 'Minutes', 3.5]] },
+            { id: 'tool-black-screen', title: 'Client PC Black Screen✅️', badge: 'Lifetime', items: [['Client PC Black Screen Activation (Lifetime)', 'Minutes', 5.4]] },
+            { id: 'tool-lika-tool', title: 'LIKA TOOL ✅️', badge: 'MDM', items: [['LIKA TOOL MDM Bypass Credits (MTK) For (Existing Users)✅️', 'Minutes', 0.803]] },
+            { id: 'tool-sky-auth', title: 'SKY AUTH TOOL', badge: 'Auto API', items: [['SKY AUTH TOOL [ FRP/FLASH CREDIT ] Auto Api Instant ✅️', '1-10 Minutes', 0.876]] },
+            { id: 'tool-oumsegsm', title: 'OumseGsm Tool Pro (OGT)', badge: 'OGT', items: [['[EXISTING USER] OumseGsmToolPro - Credits recharge (min 5)', 'Minutes', 0.663], ['[NEW USER] OumseGsmToolPro - 3 months subscription', 'Minutes', 20], ['[NEW USER] OumseGsmToolPro - 6 months subscription', 'Minutes', 25.6], ['[NEW USER] OumseGsmToolPro - 12 months subscription', 'Minutes', 31.7], ['[NEW USER] OumseGsmToolPro - Credits (min 5)', 'Minutes', 0.67]] },
+            { id: 'tool-tr-tools-pro', title: 'Tr Tools Pro { Direct Source }', badge: 'License', items: [['TR Tools Pro 1 Year Activation - Existing User', 'Minutes', 60.85], ['TR Tools Pro 1 Year Activation - New User', 'Minutes', 60.95], ['DF-TOOL UNLOCKS [ SAMSUNG , LG , TCL , WIKO, TINNO ]', 'Minutes', 0], ['XIAOMI BEAST CREDIT [ xiaomibeast.com ]', 'Minutes', 0.989], ['Ultimate Auth Tool [Xiaomi - Oppo - OnePlus - Realme] Credits', 'Minutes', 0.989]] },
+            { id: 'tool-ultra-unlocker', title: 'Ultra Unlocker { Direct Source }', badge: 'Credits', items: [['Ultraauth Tool Server Credit Exiting User', 'Minutes', 0.927]] },
+            { id: 'tool-easy-firmware', title: 'Firmware Tools Credit', badge: 'Credits', items: [['Easy Firmware Credits Any Quantity (instant)', 'Minutes', 0.824]] },
+            { id: 'tool-smarttool-pro', title: 'SmartTool Pro', badge: 'License', items: [['SmartTool Pro 1 Months Activation✅️', 'Minutes', 9.1], ['SmartTool Pro 12 Months Activation✅️', 'Minutes', 28.1], ['SmartTool Pro 3 Months Activation✅️', 'Minutes', 15.1], ['SmartTool Pro 6 Months Activation✅️', 'Minutes', 22.1], ['SmartTool Pro For 10 Hours Activation✅️', 'Minutes', 3.5]] },
+            { id: 'tool-kgfrp', title: 'KGFRP Tool', badge: 'Credits', items: [['KGFRP Tool Credits✅️', 'Minutes', 0.905]] },
+            { id: 'tool-octoplus', title: 'Octoplus / Octopus Box { Direct Source }', badge: 'Reset', items: [['HWID Limit Reset for Octoplus Tool', 'Minutes', 9]] },
+            { id: 'tool-knox-pro', title: 'KNOX PRO TOOL', badge: 'Credits', items: [['KNOX PRO TOOL Credit User Knoxmulti.com', 'Minutes', 0.927]] },
+            { id: 'tool-gsmfirmwareteam', title: 'gsmfirmwareteam', badge: 'Balance', items: [['gsmfirmwareteam Balance Transfer', 'Minutes', 0.752]] },
+            { id: 'tool-frp-killer', title: 'FRP Killer Tool✅️', badge: 'Credits', items: [['FRP Killer Tool Credits For Xiaomi FRP Unlock (Existing User)✅️', 'Minutes', 0.618]] },
+            { id: 'tool-powertoolauth', title: 'Powertoolauth✅️', badge: 'Credits', items: [['Power Tool Auth Transfer (Credits for Existing User)', 'Minutes', 0.917]] },
+            { id: 'tool-apex-multi', title: 'APEX MULTI TOOL✅️', badge: 'Credits', items: [['ApexMultiTool Xiaomi Flash FRP FDL Credits Refill✅️', 'Minutes', 0.779]] },
+            { id: 'tool-mrst-pro', title: 'MRST PRO Tool', badge: 'License', items: [['MRST Pro Tool Activation – 12 Months License', 'Minutes', 25.01]] },
+            { id: 'tool-nexus-frp', title: 'NEXUS FRP Tool', badge: 'Credits', items: [['NEXUS FRP Tool [ Xiaomi FRP Unlock Tool ] Existing Users Only', 'Minutes', 0.928]] },
+            { id: 'tool-global-unlocker', title: 'Global Unlocker Pro', badge: 'Auto API', items: [['Global Unlocker Pro unlock/repair/frp - Exist USER [ Auto API ]', 'Minutes', 0.773], ['Global Unlocker Pro unlock/repair/frp - NEW USER [ Auto API ]', 'Minutes', 0.773]] },
+            { id: 'tool-motowork', title: 'www.motoworktool.com', badge: 'License', items: [['Moto Work Tool - 1 Year Activation Code DT Pro Tool', 'Minutes', 15.5]] },
+            { id: 'tool-xiaomi-auth', title: 'xiaomi auth tool', badge: 'Credits', items: [['Avatar Auth Tool> AAT Credit Any Qnt (AUTH, FRP, FASTBOOT TO EDL)', 'Minutes', 0.701], ['Xiaomi Pro Tool by Credits For Existing User', 'Minutes', 0.59]] },
+            { id: 'tool-click-tool', title: 'Click Tool Pro', badge: 'Auto API', items: [['Click Tool Pro New Account Credits (min 5) Instant AUTO API', 'Minutes', 0.906], ['Click Tool Pro Credits Refill Existing User (min 5) AUTO API', 'Minutes', 1.236]] },
+            { id: 'tool-meow-realme', title: 'RealMe Login Tool OTP Auto Api', badge: 'OTP', items: [['Meow RealMe Login Tool OTP (Realme Rcsm Flashing) | Instant', 'Minutes', 1.133]] },
+            { id: 'tool-xiaomi-king', title: 'Xiaomi king tool', badge: 'Credits', items: [['Xiaomi king tool Tool by Credits for existing user', 'Minutes', 0.721]] },
+            { id: 'tool-givemerom', title: 'Give Me Rom', badge: 'Auto API', items: [['Give Me Rom Credits Any Quantity ✅ INSTANT AUTO API', 'Minutes', 1.3336]] },
+            { id: 'tool-zkeytool', title: 'zkeytool', badge: 'Auto API', items: [['ZKEY SAMSUNG FRP IMEI Tool Credits (1 Device 15 CRD)', 'Minutes', 0.11]] },
+            { id: 'tool-meow-login', title: 'Meow Login Tool', badge: 'OTP', items: [['Meow Tool Realme (Flashing + Reset Frp + Format) Auth Account', 'Minutes', 0.536]] },
+            { id: 'tool-the-magic', title: 'THE MAGIC TOOL', badge: 'MDM', items: [['The Magic Tool [IMEI, MDM, Factory Enable, Frp, Unlock] (New User)', 'Minutes', 0.988], ['The Magic Tool [IMEI, MDM, Factory Enable, Frp, Unlock] (Old User)', 'Minutes', 0.988]] },
+            { id: 'tool-idm', title: 'Internet Download Manager IDM', badge: 'License', items: [['Internet Download Manager IDM Official Licence (1 Year) 1 PC', 'Minutes', 11.4]] },
+            { id: 'tool-sam-token', title: 'Sam-Token Tool', badge: 'Credits', items: [['Sam-Token Tool Credit Transfer For (Existing Users)', 'Minutes', 0.999], ['Sam-Token Tool Credit Transfer For (New Users)', 'Minutes', 0.999]] },
+            { id: 'tool-xyno-miflash', title: 'Xyno Miflash Tool', badge: 'Auto API', items: [['Xyno Tool For Xiaomi Credits [FLASH, EDL, FRP & BOOTLOADER]', 'Minutes', 1.112]] },
+            { id: 'tool-guerra-tool', title: 'Guerra Tool', badge: 'Motorola', items: [['THE GUERRATOOL MOTOROLA MTK/SPD - NEW USER', 'Minutes', 0.979], ['THE GUERRATOOL MOTOROLA MTK/SPD - EXISTING USER', 'Minutes', 0.979]] },
+            { id: 'tool-apple-gmail', title: 'Apple ID & Gmail ID Create New', badge: 'Account', items: [['Create New American Gmail With Password', 'Minutes', 0], ['Account Apple ID USA AUTO API (appstore only)', 'Minutes', 2.85]] },
+            { id: 'tool-android-root', title: 'Android Root Tool (ART)', badge: 'License', items: [['Android Root Tool ART Activation For (1 Year)', 'Minutes', 16.2], ['Android Root Tool [ART] 6 Months Activation 1 Pc', 'Minutes', 8.8]] },
+            { id: 'tool-vodafone', title: 'VODAFONE RECHARGE CARD', badge: 'Card', items: [['Vodafone Recharge Card 5QR Instant Reply', 'Minutes', 0.11]] },
+            { id: 'tool-best-unlocker', title: 'Best Unlocker', badge: 'Credits', items: [['Best Unlocker Credit', 'Minutes', 0.12]] },
+            { id: 'tool-windows-keys', title: 'Windows Official Activation Key Services', badge: 'Windows', items: [['Microsoft Windows 10/11 Pro OEM Lifetime Activation', 'Minutes', 5.8], ['Microsoft Windows 10 Professional Genuine License Key – 1 PC Lifetime', 'Minutes', 2.9], ['Microsoft Windows 11 Professional Genuine License Key – 1 PC Lifetime', 'Minutes', 2.9]] },
+            { id: 'tool-cerberus-pro', title: 'Cerberus Tool Pro', badge: 'License', items: [['Cerberus Tool Pro - 3 Month', 'Minutes', 24.5], ['Cerberus Tool Pro - 1 Month', 'Minutes', 12.5], ['Cerberus Credit Refill', 'Minutes', 0.515], ['Cerberus Tool Pro - 1 Year', 'Minutes', 36.5]] },
+            { id: 'tool-realme-pro', title: 'Realme Pro Tool', badge: 'OTP', items: [['Realme Pro Tool - Realme MTK QC Pin FRP Reset 1 Click OTP✅️', 'Minutes', 4]] },
+            { id: 'tool-optimus-frp', title: 'Optimus FRP IMEI Tool', badge: 'Credits', items: [['Optimus FRP IMEI Tool Credits For (Existing Users)✅', 'Minutes', 0.886]] },
+            { id: 'tool-king-unlock', title: 'KING Unlock (KINGUNLOCK)', badge: 'Credits', items: [['KING Unlock (KINGUNLOCK) Credits for existing User', 'Minutes', 0.453]] },
+            { id: 'tool-king-tools', title: 'KING TOOLS', badge: 'Credits', items: [['KING TOOLS Transfer Credits to Existing Account (Instant)', 'Minutes', 0.406]] },
+            { id: 'tool-gs-auth', title: 'GS AUTH TOOL XIAOMI CREDIT', badge: 'Xiaomi', items: [['GS AUTH TOOL XIAOMI CREDIT [ gsauthtool.com ]', 'Minutes', 0.989]] },
+            { id: 'tool-galaxy-realme', title: 'GALAXY REALME AUTH FLASH OTP', badge: 'OTP', items: [['GALAXY REALME AUTH FLASH OTP {GRT} (Galaxy-Realme.Com)', 'Minutes', 4.347]] },
+            { id: 'tool-easy-auth', title: 'Easy Auth Tool Realme Auth OTP', badge: 'OTP', items: [['Easy Auth Tool Realme Auth OTP (www.easyauthtool.com)', 'Minutes', 0]] },
+            { id: 'tool-apple-id-random', title: 'APPLE ID (ICLOUD) & GMAIL', badge: 'Account', items: [['APPLE ID (FOR APP STORE) [Random Country]', 'Minutes', 1.85]] },
+            { id: 'tool-ufi-server', title: 'UFI SERVER CREDITS', badge: 'Auto API', items: [['UFI Server Credits (instant) Auto Api ✅', 'Minutes', 0.969]] },
+            { id: 'tool-micpid', title: 'MiCPID Tool', badge: 'Xiaomi', items: [['MiCPID Tool 100 Credit Pack (Existing User)', 'Minutes', 0.11], ['MiCPID Tool 1000 Credit Pack (Existing User)', 'Minutes', 0.11], ['MiCPID Tool 3000 Credit Pack (Existing User)', 'Minutes', 0.11], ['MiCPID Tool 500 Credit Pack (Existing User)', 'Minutes', 0.11], ['MiCPID Tool Credits for Existing User', 'Minutes', 0.11]] },
+            { id: 'tool-ai-smart', title: 'AI Smart Tools ✅️', badge: 'AI', items: [['GPT PRO Tool Activation (6 Months - 1 Pc)', 'Minutes', 27.34], ['GPT PRO Tool Activation (3 Months - 1 Pc)', 'Minutes', 19.34], ['GPT PRO Tool Activation (1 Month - 1 Pc)', 'Minutes', 9.639]] },
+            { id: 'tool-mi-auth-mat', title: 'Mi Auth Tool [MAT] miauthtool.com', badge: 'Xiaomi', items: [['Mi Auth Tool QC/MTK v5 v6 EDL/FRP/EFS [Existing User]✅️', 'Minutes', 0.11], ['Mi Auth Tool QC/MTK v5 v6 EDL/FRP/EFS [New User]✅️', 'Minutes', 0.11]] },
+            { id: 'tool-mi-cert-online', title: 'Mi Cert Online', badge: 'Auto API', items: [['PEGASUS TOOL AUTO API EXISTING USER [micert.net]✅️', 'Minutes', 0]] },
+            { id: 'tool-capcut-pro', title: 'CapCut Pro Services✅️', badge: 'Design', items: [['CapCut Pro 1 Month - Random Account/Email, Private', 'Minutes', 6.9]] },
+            { id: 'tool-hydra', title: 'Hydra Tool & Credits Online Activation', badge: 'License', items: [['Hydra Tool Digital License (12 Months )', 'Minutes', 20], ['Hydra Tool Digital License (3 Months)', 'Minutes', 8.4], ['Hydra Tool Digital License (6 Months)', 'Minutes', 12.2], ['Hydra Pro Activation For Dongle Users', 'Minutes', 31.6], ['Hydra Tool 10 Credits Pack', 'Minutes', 8.4], ['Hydra Tool 100 Credits Pack', 'Minutes', 77.6], ['Hydra Tool 20 Credits Pack', 'Minutes', 16], ['Hydra Tool 50 Credits Pack', 'Minutes', 39]] },
+            { id: 'tool-sk-unlocker', title: 'SK.UNLOCKER TOOL', badge: 'License', items: [['SK.UNLOCKER Activation Tool [2 YEARS 1 PC] ✅️', 'Minutes', 13.09], ['SK.UNLOCKER Activation Tool [1 YEAR 1 PC] ✅️', 'Minutes', 25.09], ['SK.UNLOCKER Activation Tool [3 Months 1 PC] Android Only', 'Minutes', 18.79]] },
+            { id: 'tool-vpn-wireguard', title: 'VPN WireGuard', badge: 'VPN', items: [['VPN WireGuard USA Premium Unlimited for (1 Year)', 'Minutes', 26.09]] },
+            { id: 'tool-mi-assistant-pro', title: 'Mi Assistant Pro (Xiaomi FRP Remove)', badge: 'Xiaomi', items: [['Mi Assistant Pro - Credit Refill for Existing User', 'Minutes', 0.958]] },
+            { id: 'tool-repair-fix-xiaomi', title: 'Repair-Fix Xiaomi Auth Tool', badge: 'Auto API', items: [['Repair-Fix Xiaomi Auth Tool Credit AUTO API [EXISTING USER]', 'Minutes', 0.515]] },
+            { id: 'tool-mobilesea', title: 'MobileSea', badge: 'License', items: [['MobileSea Tool Credit 10 Credit', 'Minutes', 5.717], ['MobileSea Tool [ 3 Month ] Activation', 'Minutes', 7.947], ['MobileSea Tool [ 6 Months ] Activation', 'Minutes', 13.4], ['MobileSea Tool [ 12 Months ] Activation', 'Minutes', 14.9]] },
+            { id: 'tool-hunter-unlocker', title: 'Hunter Unlocker', badge: 'Credits', items: [['Hunter Unlocker [Multi-Brand] Credits for new user', 'Minutes', 0.675], ['Hunter Unlocker [Multi-Brand] Credits for Existing/Old User', 'Minutes', 0.675]] },
+            { id: 'tool-furious-gold', title: 'Furious Gold Credits', badge: 'Credits', items: [['Furious gold credit✅', 'Minutes', 0.881]] },
+            { id: 'tool-xiaomi-fire-xft', title: 'Xiaomi Fire Tool XFT', badge: 'Xiaomi', items: [['Xiaomi Fire Tool XFT Credit Any Qnt (AUTH, FRP, EDL)', 'Minutes', 3.283]] },
+            { id: 'tool-mifixpro', title: 'MIFIXPRO', badge: 'Xiaomi', items: [['Xaiomi Fix Pro (MIFIXPRO) TOOL QC/ MTK/ FDL / FRP / EFS Reset', 'Minutes', 1.009]] },
+            { id: 'tool-mworker', title: 'MWorker', badge: 'Credits', items: [['Moto-Key (MWorker-Tool) Unlock / FRP Credits [INSTANT]', 'Minutes', 0.948]] },
+            { id: 'tool-mi-bypass', title: 'MI-Byass MI Byass Tool Credit', badge: 'Credits', items: [['MI-Byass Tool Credit (New User)', 'Minutes', 0.659], ['Mi-Bypass Tool Any Credit (Old and existing User)', 'Minutes', 0.659]] },
+            { id: 'tool-xfp-tool', title: 'XFP XIAOMI FLASHER PRO Tool', badge: 'Xiaomi', items: [['Xiaomi Flasher Pro ( XFP ) Credit Recharge Existing Users', 'Minutes', 0.721]] },
+            { id: 'tool-x-tool-pro-credit', title: 'X-Tool PRO Credit', badge: 'Credits', items: [['X-Tool PRO Credit Any Qty [Existing Account]', 'Minutes', 0.989]] },
+            { id: 'tool-global-realme-otp', title: 'Global Realme OTP', badge: 'OTP', items: [['Global Realme OTP Tool ✅', 'Minutes', 2.359]] },
+            { id: 'tool-global-frp-realme', title: 'Global Frp Tool Realme', badge: 'Realme', items: [['Global Frp Tool Realme 1 Click FRP Unlock Credit', 'Minutes', 0.958]] },
+            { id: 'tool-unlockservicetool', title: 'UnlockServiceTool Credits', badge: 'Credits', items: [['UnlockServiceTool Credits Multi-Brand MTK SPD QC', 'Minutes', 0.927]] },
+            { id: 'tool-realmekey', title: 'RealmeKey', badge: 'API', items: [['RealmeKey Xiaomi Mi Assistant Frp Credits 24x7 Api', 'Minutes', 0.587]] },
+            { id: 'tool-moto-king-pro', title: 'Moto King Pro { Direct Source }', badge: 'License', items: [['MOTOKINGPRO RENTAL 72H 1PC', 'Minutes', 8.4], ['MOTOKINGPRO 12 MONTH 1PC', 'Minutes', 29.49], ['MOTOKINGPRO 6 MONTH 1PC', 'Minutes', 17.499], ['MOTOKINGPRO 3 MONTH 1PC', 'Minutes', 12]] },
+            { id: 'tool-kgfix', title: 'KGFIX Tool { Direct Source }', badge: 'License', items: [['KGFixTool - Activation 12 Month', 'Minutes', 26.89], ['KGFixTool - Activation 6 Month', 'Minutes', 18.89], ['KGFixTool - Activation 3 Month', 'Minutes', 15.7], ['Kgfix tool credits', 'Minutes', 9.6]] },
+            { id: 'tool-furious-gold-direct', title: 'Furious Gold { Direct Source }', badge: 'Credits', items: [['Furious Gold Credits', 'Minutes', 0.901]] },
+            { id: 'tool-auth-flash-direct', title: 'Auth Flash Tool { Direct Source }', badge: 'Auth', items: [['AuthFlash Tool (AFT) Add Credit - Existing User', 'Minutes', 0], ['AuthFlash Tool (AFT) Create New User', 'Minutes', 0]] },
+            { id: 'tool-ameer', title: 'Ameer Tool { Direct Source }', badge: 'Hardware', items: [['Ameer Tool (Hardware Tool) [1 PC - 1 Year Renew Only]', 'Minutes', 26.8], ['Ameer Tool Activation 1 Pc 12 Months [Hardware Tool]', 'Minutes', 71.8], ['Ameer Tool Activation 1 Pc 6 Months [Hardware Tool]', 'Minutes', 40.9], ['Ameer Tool Activation 1 Pc 3 Months [Hardware Tool]', 'Minutes', 21.8]] },
+            { id: 'tool-zkey-direct', title: 'Zkey Tool { Direct Source }', badge: 'FRP', items: [['ZKey Client Tool - FRP Samsung Instant With IMEI', 'Minutes', 0.876]] },
+            { id: 'tool-micpid-direct', title: 'MiCPID Tool { Direct Source }', badge: 'Xiaomi', items: [['MiCPID Tool Credits for Existing User', 'Minutes', 0.948]] },
+            { id: 'tool-magic-guerra-direct', title: 'The Magic Tool | GUERRA TOOL { Direct Source }', badge: 'Motorola', items: [['Guerratool Motorola MTK/SPD - EXISTING USER', 'Minutes', 0.958], ['The Magic tool Motorola - EXISTING USER', 'Minutes', 0], ['The Magic tool Motorola - NEW USER', 'Minutes', 0]] },
+            { id: 'tool-z3x', title: 'Z3X Services { Direct Source }', badge: 'Credits', items: [['Z3x Unlock Credits Pack 300 Pack', 'Minutes', 31.501], ['z3x Unlock Credits Pack of 500 Credits', 'Minutes', 52.0005], ['z3x Unlock Refill Credits', 'Minutes', 0.114]] },
+            { id: 'tool-canva-pro', title: 'Canva Tool Activation', badge: 'Design', items: [['Canva Pro For (3 Months) Best Graphic Design Tool/Android APP✅️', 'Minutes', 2.1], ['Canva Pro For (6 Months) Best Graphic Design Tool/Android APP✅️', 'Minutes', 2.7999], ['Canva Pro For (1 Month) Best Graphic Design Tool/Android APP✅️', 'Minutes', 1.6], ['Canva Pro For (1 Year) Best Graphic Design Tool/Android APP✅️', 'Minutes', 3.6999]] },
+            { id: 'tool-pubg', title: 'Pubg Game Credits DIRECT TOP UP [ UC ] OFFICIAL', badge: 'Gaming', items: [['PUBG Mobile 60 UC [ DIRECT TOP-UP ]', 'Minutes', 0.948], ['Pubg Mobile 300 OR 300 + 25 UC [ DIRECT TOP-UP ]', 'Minutes', 4.9], ['PUBG Mobile 600 OR 600 + 60 UC [ DIRECT TOP-UP ]', 'Minutes', 9.6], ['PUBG Mobile 1500 OR 1500 +300 UC [ DIRECT TOP-UP ]', 'Minutes', 24.5]] },
+            { id: 'tool-alien-licenses', title: 'Alien Tool Licenses', badge: 'License', items: [['Alien Tool 3 Months', 'Minutes', 13.5], ['Alien Tool 6 Months', 'Minutes', 19.5], ['Alien Tool 1 Year', 'Minutes', 29.6], ['Alien Tool Credits', 'Minutes', 1.03]] },
+            { id: 'tool-usb-redirector', title: 'USB Redirector Technician Edition { Direct Source }', badge: 'Direct', items: [['usb redirector technician edition', 'Minutes', 0]] }
         ];
 
         const GRADIENTS = ['bg-grad-indigo', 'bg-grad-sky', 'bg-grad-purple', 'bg-grad-emerald'];
+
+        const DEFAULT_CATEGORIES = [
+            { key: 'app', label: 'Applications', desc: 'Applications mobiles, web et de gestion prêtes à l’emploi.' },
+            { key: 'software', label: 'Logiciels', desc: 'Logiciels de point de vente et facturation.' },
+            { key: 'tool', label: 'Outils GSM & Licences Serveur', desc: 'Détails complets (Delivery Time & Price) avec commande directe WhatsApp.' }
+        ];
 
         const BASE_PRODUCTS = [
             { id: 'budgetpro', category: 'app', badge: 'Pro', gradient: 'bg-grad-indigo', title: 'BudgetPro', subtitle: 'Application de Gestion Financière & Caisse', desc: 'Suivez vos revenus, dépenses quotidiennes, dettes clients et bilans mensuels sur mobile et ordinateur.', price: 25, features: ['Fonctionne 100% hors ligne', 'Exportation rapports & reçus', 'Multi-devises (CDF / USD)'] },
@@ -1690,19 +858,44 @@
             { id: 'srv-install', title: 'Installation Logiciels & Systèmes', price: 20, unit: '/ poste', desc: 'Installation propre de Windows, suites Office, antivirus et pilotes.', points: ['Système rapide et sans virus', 'Configuration complète'] }
         ];
 
+        const DEFAULT_ADMINS = [{ username: 'admin', password: 'arjeson123' }];
+
+        function loadJson(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                if (!raw) return JSON.parse(JSON.stringify(fallback));
+                const parsed = JSON.parse(raw);
+                return Array.isArray(fallback) && !Array.isArray(parsed) ? JSON.parse(JSON.stringify(fallback)) : parsed;
+            } catch (_) {
+                return JSON.parse(JSON.stringify(fallback));
+            }
+        }
+
         let state = {
             theme: localStorage.getItem('arjeson_theme') || 'dark',
             filter: 'all',
             searchQuery: '',
             showAllTools: false,
-            cart: JSON.parse(localStorage.getItem('arjeson_cart') || '[]'),
-            tickets: JSON.parse(localStorage.getItem('arjeson_tickets') || '[]'),
-            products: JSON.parse(JSON.stringify(DEFAULT_PRODUCTS)),
-            services: JSON.parse(JSON.stringify(DEFAULT_SERVICES)),
-            admins: [{ username: 'admin', passwordHash: 'arjeson123' }]
+            cart: loadJson(STORAGE_KEYS.cart, []),
+            tickets: loadJson(STORAGE_KEYS.tickets, []),
+            categories: loadJson(STORAGE_KEYS.categories, DEFAULT_CATEGORIES),
+            products: loadJson(STORAGE_KEYS.products, DEFAULT_PRODUCTS),
+            services: loadJson(STORAGE_KEYS.services, DEFAULT_SERVICES),
+            admins: loadJson(STORAGE_KEYS.admins, DEFAULT_ADMINS)
         };
         let activeAdminUser = null;
+        let activeAdminTab = 'products';
 
+        function saveState(keys) {
+            keys.forEach(k => localStorage.setItem(STORAGE_KEYS[k], JSON.stringify(state[k])));
+        }
+        function showToast(msg) {
+            const el = document.getElementById('toast');
+            el.textContent = msg;
+            el.classList.add('show');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+        }
         function escapeHtml(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
         function formatPrice(p) { const n = Number(p) || 0; return n === 0 ? 'Sur demande' : `$ ${n}`; }
         function buildWhatsAppOrderUrl(toolName, offerName, delivery, price) {
@@ -1710,19 +903,24 @@
             return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
         }
 
-        function applyTheme() {
-            document.documentElement.classList.toggle('dark', state.theme === 'dark');
-        }
-        function toggleTheme() {
-            state.theme = state.theme === 'dark' ? 'light' : 'dark';
-            localStorage.setItem('arjeson_theme', state.theme);
-            applyTheme();
-        }
+        function applyTheme() { document.documentElement.classList.toggle('dark', state.theme === 'dark'); }
+        function toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('arjeson_theme', state.theme); applyTheme(); }
         function toggleMobileMenu() { document.getElementById('mobileDrawer').classList.toggle('open'); }
         function closeMobileMenu() { document.getElementById('mobileDrawer').classList.remove('open'); }
 
+        function renderFilterBar() {
+            const bar = document.getElementById('catalogFilterBar');
+            const buttons = [
+                { key: 'all', label: 'Tout' },
+                ...state.categories.map(c => ({ key: c.key, label: c.label }))
+            ];
+            bar.innerHTML = buttons.map(b =>
+                `<button type="button" class="filter-btn ${state.filter === b.key ? 'active' : ''}" data-filter="${escapeHtml(b.key)}" onclick="setFilter('${escapeHtml(b.key)}')">${escapeHtml(b.label)}</button>`
+            ).join('');
+        }
+
         function buildProductCardHTML(item) {
-            const isTool = item.category === 'tool' && Array.isArray(item.toolOffers);
+            const isTool = item.category === 'tool' && Array.isArray(item.toolOffers) && item.toolOffers.length > 0;
             if (isTool) {
                 const rowsHtml = item.toolOffers.map(off => `
                     <tr>
@@ -1734,7 +932,6 @@
                         <td class="tool-price-cell">${formatPrice(off.price)}</td>
                     </tr>
                 `).join('');
-
                 const mainWaUrl = buildWhatsAppOrderUrl(item.title, item.toolOffers[0].name, item.toolOffers[0].delivery, item.toolOffers[0].price);
                 return `
                     <article class="card">
@@ -1744,30 +941,24 @@
                                 <span class="card-badge">${escapeHtml(item.badge || 'Outil')}</span>
                             </div>
                             <div class="card-body">
-                                <div class="card-sub">${escapeHtml(item.subtitle)}</div>
+                                <div class="card-sub">${escapeHtml(item.subtitle || `${item.toolOffers.length} offres`)}</div>
                                 <h3 class="card-title">${escapeHtml(item.title)}</h3>
                                 <div class="tool-detail-table-wrap">
                                     <table class="tool-detail-table">
-                                        <thead>
-                                            <tr><th>Offre / Détail</th><th>Delivery Time</th><th style="text-align:right;">Price</th></tr>
-                                        </thead>
+                                        <thead><tr><th>Offre / Détail</th><th>Delivery Time</th><th style="text-align:right;">Price</th></tr></thead>
                                         <tbody>${rowsHtml}</tbody>
                                     </table>
                                 </div>
                             </div>
                         </div>
                         <div class="card-footer">
-                            <div>
-                                <span class="price-label">À partir de</span>
-                                <span class="price-val">${formatPrice(item.price)}</span>
-                            </div>
+                            <div><span class="price-label">À partir de</span><span class="price-val">${formatPrice(item.price)}</span></div>
                             <a href="${mainWaUrl}" target="_blank" class="btn-wa-order">Commandez</a>
                         </div>
                     </article>
                 `;
             }
-
-            const waUrl = buildWhatsAppOrderUrl(item.title, item.subtitle, 'Immédiat', item.price);
+            const waUrl = buildWhatsAppOrderUrl(item.title, item.subtitle || item.badge || 'Offre', 'Immédiat', item.price);
             return `
                 <article class="card">
                     <div>
@@ -1776,17 +967,14 @@
                             <span class="card-badge">${escapeHtml(item.badge || 'Standard')}</span>
                         </div>
                         <div class="card-body">
-                            <div class="card-sub">${escapeHtml(item.subtitle)}</div>
+                            <div class="card-sub">${escapeHtml(item.subtitle || '')}</div>
                             <h3 class="card-title">${escapeHtml(item.title)}</h3>
-                            <p class="card-text">${escapeHtml(item.desc)}</p>
+                            <p class="card-text">${escapeHtml(item.desc || '')}</p>
                             <ul class="feature-list">${(item.features || []).map(f => `<li><span class="check-dot">✓</span> ${escapeHtml(f)}</li>`).join('')}</ul>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <div>
-                            <span class="price-label">Tarif</span>
-                            <span class="price-val">${Number(item.price) === 0 ? 'Gratuit' : '$ ' + item.price}</span>
-                        </div>
+                        <div><span class="price-label">Tarif</span><span class="price-val">${Number(item.price) === 0 ? 'Gratuit' : '$ ' + item.price}</span></div>
                         <a href="${waUrl}" target="_blank" class="btn-wa-order">Commandez</a>
                     </div>
                 </article>
@@ -1797,47 +985,41 @@
             if (!q) return true;
             if ((item.title || '').toLowerCase().includes(q)) return true;
             if ((item.subtitle || '').toLowerCase().includes(q)) return true;
+            if ((item.desc || '').toLowerCase().includes(q)) return true;
             if ((item.badge || '').toLowerCase().includes(q)) return true;
             if (Array.isArray(item.toolOffers)) {
-                return item.toolOffers.some(o => o.name.toLowerCase().includes(q) || String(o.price).includes(q));
+                return item.toolOffers.some(o => (o.name || '').toLowerCase().includes(q) || String(o.price).includes(q));
             }
             return false;
         }
 
         function renderCatalog() {
+            renderFilterBar();
             const grid = document.getElementById('catalogGrid');
             const q = state.searchQuery.trim().toLowerCase();
             const allFiltered = state.products.filter(p => matchesSearch(p, q));
-
             const countEl = document.getElementById('catalogSearchCount');
             if (countEl) countEl.textContent = `${allFiltered.length} résultat${allFiltered.length > 1 ? 's' : ''}`;
 
-            const subGroups = [
-                { key: 'app', label: 'Applications', desc: 'Applications mobiles, web et de gestion prêtes à l’emploi.' },
-                { key: 'software', label: 'Logiciels', desc: 'Logiciels de point de vente et facturation.' },
-                { key: 'tool', label: 'Outils GSM & Licences Serveur', desc: 'Détails complets (Delivery Time & Price) avec commande directe WhatsApp.' }
-            ];
+            const oldTemp = document.getElementById('tempMoreBtn');
+            if (oldTemp) oldTemp.remove();
 
             if (state.filter === 'all') {
                 grid.className = 'catalog-subsections';
-                grid.innerHTML = subGroups.map(sub => {
+                grid.innerHTML = state.categories.map(sub => {
                     const items = allFiltered.filter(p => p.category === sub.key);
                     if (items.length === 0 && q) return '';
                     const isTools = sub.key === 'tool';
                     const visibleItems = (isTools && !q && !state.showAllTools) ? items.slice(0, TOOLS_INITIAL_VISIBLE) : items;
                     const showMoreBtn = (isTools && !q && items.length > TOOLS_INITIAL_VISIBLE)
-                        ? `<div class="show-more-bar">
-                                <button type="button" class="btn-secondary" onclick="toggleShowAllTools()">
-                                    ${state.showAllTools ? 'Réduire à 20 outils' : `Voir tous les outils (${items.length} au total)`}
-                                </button>
-                           </div>`
+                        ? `<div class="show-more-bar"><button type="button" class="btn-secondary" onclick="toggleShowAllTools()">${state.showAllTools ? 'Réduire à 20 outils' : `Voir tous les outils (${items.length} au total)`}</button></div>`
                         : '';
                     return `
-                        <div class="catalog-subsection" id="subsec-${sub.key}">
+                        <div class="catalog-subsection" id="subsec-${escapeHtml(sub.key)}">
                             <div class="catalog-subsection-header">
                                 <div>
                                     <h3 class="catalog-subsection-title">${escapeHtml(sub.label)}</h3>
-                                    <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 2px;">${escapeHtml(sub.desc)}</p>
+                                    <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 2px;">${escapeHtml(sub.desc || '')}</p>
                                 </div>
                                 <span class="catalog-subsection-count">${visibleItems.length} / ${items.length} affiché${items.length > 1 ? 's' : ''}</span>
                             </div>
@@ -1853,39 +1035,15 @@
                 grid.innerHTML = visibleList.map(buildProductCardHTML).join('') || `<div style="grid-column:1/-1; text-align:center; padding:40px; color:var(--text-subtle);">Aucun résultat.</div>`;
                 if (state.filter === 'tool' && !q && list.length > TOOLS_INITIAL_VISIBLE) {
                     grid.insertAdjacentHTML('afterend', `<div class="show-more-bar" id="tempMoreBtn"><button type="button" class="btn-secondary" onclick="toggleShowAllTools()">${state.showAllTools ? 'Réduire à 20 outils' : `Voir tous les outils (${list.length})`}</button></div>`);
-                } else {
-                    const old = document.getElementById('tempMoreBtn'); if (old) old.remove();
                 }
             }
-
-            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.filter === state.filter));
         }
 
-        function toggleShowAllTools() {
-            state.showAllTools = !state.showAllTools;
-            const old = document.getElementById('tempMoreBtn'); if (old) old.remove();
-            renderCatalog();
-        }
-        function onCatalogSearch() {
-            state.searchQuery = document.getElementById('catalogSearchInput').value || '';
-            const old = document.getElementById('tempMoreBtn'); if (old) old.remove();
-            renderCatalog();
-        }
-        function clearCatalogSearch() {
-            state.searchQuery = '';
-            document.getElementById('catalogSearchInput').value = '';
-            renderCatalog();
-        }
-        function setFilter(f) {
-            state.filter = f;
-            const old = document.getElementById('tempMoreBtn'); if (old) old.remove();
-            renderCatalog();
-        }
-        function launchCatalogSubsections(e) {
-            if (e) e.preventDefault();
-            setFilter('all');
-            document.getElementById('catalogue').scrollIntoView({ behavior: 'smooth' });
-        }
+        function toggleShowAllTools() { state.showAllTools = !state.showAllTools; renderCatalog(); }
+        function onCatalogSearch() { state.searchQuery = document.getElementById('catalogSearchInput').value || ''; renderCatalog(); }
+        function clearCatalogSearch() { state.searchQuery = ''; document.getElementById('catalogSearchInput').value = ''; renderCatalog(); }
+        function setFilter(f) { state.filter = f; renderCatalog(); }
+        function launchCatalogSubsections(e) { if (e) e.preventDefault(); setFilter('all'); document.getElementById('catalogue').scrollIntoView({ behavior: 'smooth' }); }
 
         function renderServices() {
             document.getElementById('servicesGrid').innerHTML = state.services.map(srv => `
@@ -1910,12 +1068,9 @@
             document.getElementById('cartTotal').textContent = '$ ' + state.cart.reduce((s, c) => s + (Number(c.price) || 0), 0);
             document.getElementById('cartCount').textContent = state.cart.length;
         }
-        function sendCartWhatsApp() {
-            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA LINK, je souhaite valider ma commande.')}`, '_blank');
-        }
+        function sendCartWhatsApp() { window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA LINK, je souhaite valider ma commande.')}`, '_blank'); }
 
-        let activeAdminTab = 'products';
-
+        /* ==================== AUTH & GESTION ADMIN ==================== */
         function syncAdminUI() {
             const loggedIn = Boolean(activeAdminUser);
             document.body.classList.toggle('admin-authenticated', loggedIn);
@@ -1927,13 +1082,27 @@
             if (info) info.textContent = loggedIn ? `Connecté en tant que ${activeAdminUser}` : '';
         }
 
+        function populateCategorySelects() {
+            const opts = state.categories.map(c => `<option value="${escapeHtml(c.key)}">${escapeHtml(c.label)}</option>`).join('');
+            const admCat = document.getElementById('admProdCat');
+            if (admCat) admCat.innerHTML = opts;
+            const filterSel = document.getElementById('adminCatFilter');
+            if (filterSel) {
+                const cur = filterSel.value || 'all';
+                filterSel.innerHTML = `<option value="all">Tous les catalogues</option>${opts}`;
+                filterSel.value = state.categories.some(c => c.key === cur) || cur === 'all' ? cur : 'all';
+            }
+        }
+
         function openAdmin(tab) {
             if (!activeAdminUser) {
                 document.getElementById('authError').textContent = '';
+                document.getElementById('authLoginForm').reset();
                 document.getElementById('authModal').classList.add('open');
                 return;
             }
             if (tab) activeAdminTab = tab;
+            populateCategorySelects();
             switchAdminTab(activeAdminTab);
             document.getElementById('adminModal').classList.add('open');
         }
@@ -1942,38 +1111,124 @@
             activeAdminTab = tab;
             document.querySelectorAll('.admin-tab').forEach(b => b.classList.toggle('active', b.dataset.adminTab === tab));
             document.getElementById('adminTabProducts').style.display = tab === 'products' ? 'block' : 'none';
+            document.getElementById('adminTabCategories').style.display = tab === 'categories' ? 'block' : 'none';
             document.getElementById('adminTabServices').style.display = tab === 'services' ? 'block' : 'none';
             document.getElementById('adminTabTickets').style.display = tab === 'tickets' ? 'block' : 'none';
+            document.getElementById('adminTabAdmins').style.display = tab === 'admins' ? 'block' : 'none';
             renderAdminPanel();
+        }
+
+        function toggleOfferBoxForCategory() {
+            const cat = document.getElementById('admProdCat').value;
+            document.getElementById('admToolOffersBox').style.display = cat === 'tool' ? 'block' : 'none';
+        }
+        document.getElementById('admProdCat').addEventListener('change', toggleOfferBoxForCategory);
+
+        function addOfferRow(offer = { name: '', delivery: 'Minutes', price: 0 }) {
+            const wrap = document.getElementById('admToolOffersList');
+            const row = document.createElement('div');
+            row.className = 'offer-edit-row';
+            row.innerHTML = `
+                <input type="text" class="form-control off-name" placeholder="Nom de l'offre" value="${escapeHtml(offer.name)}">
+                <input type="text" class="form-control off-del" placeholder="Délai" value="${escapeHtml(offer.delivery || 'Minutes')}">
+                <input type="number" step="0.01" min="0" class="form-control off-price" placeholder="Prix $" value="${Number(offer.price) || 0}">
+                <button type="button" class="btn-mini btn-del" onclick="this.parentElement.remove()">✕</button>
+            `;
+            wrap.appendChild(row);
+        }
+
+        function startProductEdit(id) {
+            const p = state.products.find(x => x.id === id);
+            if (!p) return;
+            populateCategorySelects();
+            document.getElementById('admProdEditId').value = p.id;
+            document.getElementById('admProdFormTitle').textContent = `Modifier : ${p.title}`;
+            document.getElementById('admProdCancelEdit').style.display = 'inline-flex';
+            document.getElementById('admProdSubmitBtn').textContent = 'Enregistrer les modifications';
+            document.getElementById('admProdTitle').value = p.title || '';
+            document.getElementById('admProdCat').value = p.category || 'app';
+            document.getElementById('admProdBadge').value = p.badge || '';
+            document.getElementById('admProdSub').value = p.subtitle || '';
+            document.getElementById('admProdPrice').value = Number(p.price) || 0;
+            document.getElementById('admProdDesc').value = (p.features && p.features.length) ? p.features.join('\n') : (p.desc || '');
+            toggleOfferBoxForCategory();
+            const list = document.getElementById('admToolOffersList');
+            list.innerHTML = '';
+            (p.toolOffers || []).forEach(off => addOfferRow(off));
+            document.getElementById('adminProductForm').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function cancelProductEdit() {
+            document.getElementById('admProdEditId').value = '';
+            document.getElementById('admProdFormTitle').textContent = 'Ajouter un élément au catalogue';
+            document.getElementById('admProdCancelEdit').style.display = 'none';
+            document.getElementById('admProdSubmitBtn').textContent = 'Ajouter au catalogue';
+            document.getElementById('adminProductForm').reset();
+            document.getElementById('admToolOffersList').innerHTML = '';
+            toggleOfferBoxForCategory();
         }
 
         function renderAdminPanel() {
             if (!activeAdminUser) return;
-            const q = (document.getElementById('adminSearchInput')?.value || '').trim().toLowerCase();
-            const prodList = state.products.filter(p => !q || matchesSearch(p, q)).slice(0, 60);
-            document.getElementById('adminCatalogList').innerHTML = prodList.map(p => `
-                <div class="admin-list-item">
-                    <div>
-                        <strong>${escapeHtml(p.title)}</strong>
-                        <span class="dl-source-tag" style="margin-left:6px;">${escapeHtml(p.category)}</span>
-                        <div class="dl-meta">${escapeHtml(p.subtitle || '')} — ${formatPrice(p.price)}</div>
-                    </div>
-                    <div style="display:flex; gap:6px;">
-                        <button type="button" class="btn-mini btn-del" onclick="deleteAdminProduct('${escapeHtml(p.id)}')">Supprimer</button>
-                    </div>
-                </div>
-            `).join('') || '<p style="color:var(--text-subtle);">Aucun élément.</p>';
+            populateCategorySelects();
 
+            /* Catalogue complet */
+            const q = (document.getElementById('adminSearchInput')?.value || '').trim().toLowerCase();
+            const catFilter = document.getElementById('adminCatFilter')?.value || 'all';
+            const prodList = state.products.filter(p => (catFilter === 'all' || p.category === catFilter) && (!q || matchesSearch(p, q)));
+            const summary = document.getElementById('adminCatalogSummary');
+            if (summary) summary.textContent = `${prodList.length} élément(s) affiché(s) sur ${state.products.length} au total.`;
+
+            document.getElementById('adminCatalogList').innerHTML = prodList.map(p => {
+                const catLabel = state.categories.find(c => c.key === p.category)?.label || p.category;
+                const offersCount = Array.isArray(p.toolOffers) ? ` • ${p.toolOffers.length} offre(s)` : '';
+                return `
+                    <div class="admin-list-item">
+                        <div style="flex:1; min-width:220px;">
+                            <strong>${escapeHtml(p.title)}</strong>
+                            <span class="dl-source-tag" style="margin-left:6px;">${escapeHtml(catLabel)}</span>
+                            <div class="dl-meta">${escapeHtml(p.subtitle || '')} — ${formatPrice(p.price)}${offersCount}</div>
+                        </div>
+                        <div style="display:flex; gap:6px;">
+                            <button type="button" class="btn-mini btn-edit" onclick="startProductEdit('${escapeHtml(p.id)}')">Modifier</button>
+                            <button type="button" class="btn-mini btn-del" onclick="deleteAdminProduct('${escapeHtml(p.id)}')">Supprimer</button>
+                        </div>
+                    </div>
+                `;
+            }).join('') || '<p style="color:var(--text-subtle);">Aucun élément.</p>';
+
+            /* Catégories / Catalogues */
+            document.getElementById('adminCategoriesList').innerHTML = state.categories.map((c, idx) => {
+                const count = state.products.filter(p => p.category === c.key).length;
+                return `
+                    <div class="admin-list-item">
+                        <div>
+                            <strong>${escapeHtml(c.label)}</strong> <span class="dl-source-tag">${count} élément(s)</span>
+                            <div class="dl-meta">${escapeHtml(c.desc || '')}</div>
+                        </div>
+                        <div style="display:flex; gap:6px;">
+                            <button type="button" class="btn-mini btn-edit" onclick="renameCategory(${idx})">Renommer</button>
+                            ${state.categories.length > 1 ? `<button type="button" class="btn-mini btn-del" onclick="deleteCategory(${idx})">Supprimer</button>` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            /* Services */
             document.getElementById('adminServicesList').innerHTML = state.services.map(s => `
                 <div class="admin-list-item">
                     <div>
                         <strong>${escapeHtml(s.title)}</strong>
                         <div class="dl-meta">$ ${escapeHtml(s.price)} — ${escapeHtml(s.desc)}</div>
                     </div>
-                    <button type="button" class="btn-mini btn-del" onclick="deleteAdminService('${escapeHtml(s.id)}')">Supprimer</button>
+                    <div style="display:flex; gap:6px;">
+                        <button type="button" class="btn-mini btn-edit" onclick="startServiceEdit('${escapeHtml(s.id)}')">Modifier</button>
+                        <button type="button" class="btn-mini btn-del" onclick="deleteAdminService('${escapeHtml(s.id)}')">Supprimer</button>
+                    </div>
                 </div>
             `).join('') || '<p style="color:var(--text-subtle);">Aucun service.</p>';
 
+            /* Tickets */
             document.getElementById('adminTicketsList').innerHTML = state.tickets.map((t, idx) => `
                 <div class="admin-list-item">
                     <div>
@@ -1983,77 +1238,230 @@
                     <button type="button" class="btn-mini btn-del" onclick="deleteAdminTicket(${idx})">Supprimer</button>
                 </div>
             `).join('') || '<p style="color:var(--text-subtle);">Aucun ticket.</p>';
+
+            /* Admins */
+            document.getElementById('adminAccountsList').innerHTML = state.admins.map((a, idx) => {
+                const isCurrent = a.username === activeAdminUser;
+                const canDelete = state.admins.length > 1 && !isCurrent;
+                return `
+                    <div class="admin-list-item">
+                        <div>
+                            <strong>${escapeHtml(a.username)}</strong>
+                            ${isCurrent ? '<span class="dl-source-tag" style="margin-left:6px;">Session active</span>' : ''}
+                        </div>
+                        ${canDelete ? `<button type="button" class="btn-mini btn-del" onclick="deleteAdminAccount(${idx})">Supprimer</button>` : ''}
+                    </div>
+                `;
+            }).join('');
         }
 
         function deleteAdminProduct(id) {
             state.products = state.products.filter(p => p.id !== id);
+            saveState(['products']);
             renderCatalog();
             renderAdminPanel();
-        }
-        function deleteAdminService(id) {
-            state.services = state.services.filter(s => s.id !== id);
-            renderServices();
-            renderAdminPanel();
-        }
-        function deleteAdminTicket(idx) {
-            state.tickets.splice(idx, 1);
-            localStorage.setItem('arjeson_tickets', JSON.stringify(state.tickets));
-            renderTickets();
-            renderAdminPanel();
+            showToast('Élément supprimé.');
         }
 
         document.getElementById('adminProductForm').addEventListener('submit', e => {
             e.preventDefault();
+            const editId = document.getElementById('admProdEditId').value;
             const title = document.getElementById('admProdTitle').value.trim();
             const category = document.getElementById('admProdCat').value;
-            const subtitle = document.getElementById('admProdSub').value.trim() || 'Ajout Admin';
-            const price = Number(document.getElementById('admProdPrice').value) || 0;
-            const desc = document.getElementById('admProdDesc').value.trim();
+            const badge = document.getElementById('admProdBadge').value.trim() || (category === 'tool' ? 'Outil' : 'Admin');
+            const subtitle = document.getElementById('admProdSub').value.trim();
+            const rawText = document.getElementById('admProdDesc').value.trim();
             if (!title) return;
-            state.products.unshift({
-                id: 'custom-' + Date.now(),
+
+            let toolOffers = undefined;
+            let price = Number(document.getElementById('admProdPrice').value) || 0;
+            if (category === 'tool') {
+                const rows = [...document.querySelectorAll('#admToolOffersList .offer-edit-row')];
+                const parsed = rows.map(r => ({
+                    name: r.querySelector('.off-name').value.trim(),
+                    delivery: r.querySelector('.off-del').value.trim() || 'Minutes',
+                    price: Number(r.querySelector('.off-price').value) || 0
+                })).filter(o => o.name);
+                if (parsed.length) {
+                    toolOffers = parsed;
+                    price = Math.min(...parsed.map(o => o.price));
+                }
+            }
+
+            const lines = rawText ? rawText.split('\n').map(l => l.trim()).filter(Boolean) : [];
+            const payload = {
                 category,
-                badge: category === 'tool' ? 'Outil' : 'Admin',
-                gradient: GRADIENTS[state.products.length % GRADIENTS.length],
+                badge,
                 title,
-                subtitle,
-                desc,
+                subtitle: subtitle || (toolOffers ? `${toolOffers.length} offres • Livraison rapide` : 'Mise à jour Admin'),
+                desc: category === 'tool' ? '' : rawText,
+                features: category === 'tool' ? [] : lines,
                 price,
-                features: desc ? [desc] : []
-            });
-            e.target.reset();
+                ...(toolOffers ? { toolOffers } : {})
+            };
+
+            if (editId) {
+                const idx = state.products.findIndex(p => p.id === editId);
+                if (idx !== -1) state.products[idx] = { ...state.products[idx], ...payload };
+                showToast('Élément modifié.');
+            } else {
+                state.products.unshift({
+                    id: 'custom-' + Date.now(),
+                    gradient: GRADIENTS[state.products.length % GRADIENTS.length],
+                    ...payload
+                });
+                showToast('Élément ajouté.');
+            }
+
+            saveState(['products']);
+            cancelProductEdit();
             renderCatalog();
             renderAdminPanel();
         });
 
+        /* Catégories */
+        document.getElementById('adminCategoryForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const label = document.getElementById('admCatLabel').value.trim();
+            const desc = document.getElementById('admCatDesc').value.trim();
+            if (!label) return;
+            const key = label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + Date.now().toString().slice(-4);
+            state.categories.push({ key, label, desc });
+            saveState(['categories']);
+            e.target.reset();
+            renderCatalog();
+            renderAdminPanel();
+            showToast('Catalogue ajouté.');
+        });
+
+        function renameCategory(idx) {
+            const cat = state.categories[idx];
+            if (!cat) return;
+            const next = prompt('Nouveau nom du catalogue :', cat.label);
+            if (!next || !next.trim()) return;
+            cat.label = next.trim();
+            saveState(['categories']);
+            renderCatalog();
+            renderAdminPanel();
+            showToast('Catalogue renommé.');
+        }
+
+        function deleteCategory(idx) {
+            const cat = state.categories[idx];
+            if (!cat || state.categories.length <= 1) return;
+            const fallbackKey = state.categories[0].key === cat.key ? state.categories[1].key : state.categories[0].key;
+            state.products.forEach(p => { if (p.category === cat.key) p.category = fallbackKey; });
+            state.categories.splice(idx, 1);
+            if (state.filter === cat.key) state.filter = 'all';
+            saveState(['categories', 'products']);
+            renderCatalog();
+            renderAdminPanel();
+            showToast('Catalogue supprimé.');
+        }
+
+        /* Services */
+        function startServiceEdit(id) {
+            const s = state.services.find(x => x.id === id);
+            if (!s) return;
+            document.getElementById('admSrvEditId').value = s.id;
+            document.getElementById('admSrvFormTitle').textContent = `Modifier : ${s.title}`;
+            document.getElementById('admSrvCancelEdit').style.display = 'inline-flex';
+            document.getElementById('admSrvSubmitBtn').textContent = 'Enregistrer';
+            document.getElementById('admSrvTitle').value = s.title;
+            document.getElementById('admSrvPrice').value = s.price;
+            document.getElementById('admSrvDesc').value = s.desc;
+        }
+        function cancelServiceEdit() {
+            document.getElementById('admSrvEditId').value = '';
+            document.getElementById('admSrvFormTitle').textContent = 'Ajouter un service';
+            document.getElementById('admSrvCancelEdit').style.display = 'none';
+            document.getElementById('admSrvSubmitBtn').textContent = 'Ajouter le service';
+            document.getElementById('adminServiceForm').reset();
+        }
         document.getElementById('adminServiceForm').addEventListener('submit', e => {
             e.preventDefault();
+            const editId = document.getElementById('admSrvEditId').value;
             const title = document.getElementById('admSrvTitle').value.trim();
             const price = Number(document.getElementById('admSrvPrice').value) || 0;
             const desc = document.getElementById('admSrvDesc').value.trim();
             if (!title) return;
-            state.services.unshift({ id: 'srv-' + Date.now(), title, price, unit: '/ intervention', desc, points: [] });
-            e.target.reset();
+            if (editId) {
+                const idx = state.services.findIndex(s => s.id === editId);
+                if (idx !== -1) state.services[idx] = { ...state.services[idx], title, price, desc };
+                showToast('Service modifié.');
+            } else {
+                state.services.unshift({ id: 'srv-' + Date.now(), title, price, unit: '/ intervention', desc, points: [] });
+                showToast('Service ajouté.');
+            }
+            saveState(['services']);
+            cancelServiceEdit();
             renderServices();
             renderAdminPanel();
         });
-
-        function handleAdminButtonClick() {
-            openAdmin(activeAdminTab);
+        function deleteAdminService(id) {
+            state.services = state.services.filter(s => s.id !== id);
+            saveState(['services']);
+            renderServices();
+            renderAdminPanel();
         }
+
+        function deleteAdminTicket(idx) {
+            state.tickets.splice(idx, 1);
+            saveState(['tickets']);
+            renderTickets();
+            renderAdminPanel();
+        }
+
+        /* Gestion des admins */
+        document.getElementById('adminAccountForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const username = document.getElementById('admNewUser').value.trim();
+            const password = document.getElementById('admNewPass').value;
+            if (!username || !password) return;
+            if (state.admins.some(a => a.username.toLowerCase() === username.toLowerCase())) {
+                showToast('Cet identifiant existe déjà.');
+                return;
+            }
+            state.admins.push({ username, password });
+            saveState(['admins']);
+            e.target.reset();
+            renderAdminPanel();
+            showToast(`Administrateur « ${username} » ajouté.`);
+        });
+
+        function deleteAdminAccount(idx) {
+            const target = state.admins[idx];
+            if (!target || target.username === activeAdminUser || state.admins.length <= 1) return;
+            state.admins.splice(idx, 1);
+            saveState(['admins']);
+            renderAdminPanel();
+            showToast(`Administrateur « ${target.username} » supprimé.`);
+        }
+
+        function resetCatalogToDefault() {
+            if (!confirm('Restaurer le catalogue, les catégories et les services par défaut ?')) return;
+            state.categories = JSON.parse(JSON.stringify(DEFAULT_CATEGORIES));
+            state.products = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+            state.services = JSON.parse(JSON.stringify(DEFAULT_SERVICES));
+            saveState(['categories', 'products', 'services']);
+            renderCatalog();
+            renderServices();
+            renderAdminPanel();
+            showToast('Catalogue restauré.');
+        }
+
+        function handleAdminButtonClick() { openAdmin(activeAdminTab); }
         function closeAuthModal() { document.getElementById('authModal').classList.remove('open'); }
         function closeAdmin() { document.getElementById('adminModal').classList.remove('open'); }
-        function logoutAdmin() {
-            activeAdminUser = null;
-            syncAdminUI();
-            closeAdmin();
-        }
+        function logoutAdmin() { activeAdminUser = null; syncAdminUI(); closeAdmin(); }
+
         document.getElementById('authLoginForm').addEventListener('submit', e => {
             e.preventDefault();
             const u = document.getElementById('authUser').value.trim();
             const p = document.getElementById('authPass').value;
-            if (u === 'admin' && p === 'arjeson123') {
-                activeAdminUser = 'admin';
+            const found = state.admins.find(a => a.username === u && a.password === p);
+            if (found) {
+                activeAdminUser = found.username;
                 syncAdminUI();
                 closeAuthModal();
                 openAdmin(activeAdminTab);
@@ -2066,14 +1474,14 @@
             e.preventDefault();
             const ref = '#AT-' + Math.floor(1000 + Math.random() * 9000);
             state.tickets.unshift({ ref, date: new Date().toLocaleDateString('fr-FR'), name: document.getElementById('tName').value, contact: document.getElementById('tContact').value, category: document.getElementById('tCategory').value, details: document.getElementById('tDetails').value });
-            localStorage.setItem('arjeson_tickets', JSON.stringify(state.tickets));
+            saveState(['tickets']);
             renderTickets();
             e.target.reset();
         });
         function renderTickets() {
             document.getElementById('ticketList').innerHTML = state.tickets.map(t => `<div class="ticket-item"><div class="ticket-item-head"><span class="ticket-ref">${t.ref}</span><span>${t.date}</span></div><div><strong>${escapeHtml(t.category)}</strong> — ${escapeHtml(t.name)}</div><div class="ticket-actions"><a href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Ticket ' + t.ref + ' - ' + t.details)}" target="_blank" class="btn-mini btn-wa">Envoyer WhatsApp</a></div></div>`).join('') || '<p style="font-size:0.82rem;color:var(--text-subtle);">Aucun ticket enregistré.</p>';
         }
-        function clearTickets() { state.tickets = []; localStorage.setItem('arjeson_tickets', '[]'); renderTickets(); }
+        function clearTickets() { state.tickets = []; saveState(['tickets']); renderTickets(); }
 
         applyTheme();
         syncAdminUI();
