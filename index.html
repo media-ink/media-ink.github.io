@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MEDIA LINK | Hub Tout-en-Un</title>
+    <title>MEDIA-INK | Hub Tout-en-Un</title>
     <style>
         /* ==========================================================================
            1. VARIABLES CSS & THÈMES (100% AUTONOME)
@@ -214,6 +214,37 @@
         .admin-panel-box { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
         .offer-edit-row { display: grid; grid-template-columns: 2fr 1fr 110px 40px; gap: 8px; margin-bottom: 8px; align-items: center; }
 
+
+        /* TABLEAU DE BORD ANALYTICS & SUIVI (100% OFFLINE, DESIGN PRO) */
+        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+        .kpi-card { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; position: relative; overflow: hidden; }
+        .kpi-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--brand-primary); }
+        .kpi-card.emerald::before { background: var(--emerald); }
+        .kpi-card.amber::before { background: var(--amber); }
+        .kpi-card.sky::before { background: #0ea5e9; }
+        .kpi-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-subtle); }
+        .kpi-value { font-size: 1.45rem; font-weight: 800; color: var(--text-main); line-height: 1.2; }
+        .kpi-sub { font-size: 0.74rem; color: var(--text-muted); font-weight: 600; }
+        .chart-card { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+        .chart-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+        .chart-bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; align-items: end; height: 130px; padding-top: 10px; border-bottom: 1px solid var(--border-color); }
+        .chart-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 4px; }
+        .chart-bar-group { display: flex; align-items: flex-end; gap: 3px; height: 95px; width: 100%; justify-content: center; }
+        .bar-vis { width: 10px; border-radius: 4px 4px 0 0; background: var(--brand-primary); opacity: 0.85; min-height: 4px; transition: height 0.25s ease; }
+        .bar-sale { width: 10px; border-radius: 4px 4px 0 0; background: var(--emerald); min-height: 0; transition: height 0.25s ease; }
+        .chart-day { font-size: 0.68rem; color: var(--text-subtle); font-weight: 700; text-transform: uppercase; }
+        .chart-legend { display: flex; gap: 14px; font-size: 0.74rem; font-weight: 700; color: var(--text-muted); }
+        .legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: middle; }
+        .status-pill { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+        .status-pending { background: rgba(245, 158, 11, 0.16); color: var(--amber); }
+        .status-paid { background: rgba(16, 185, 129, 0.16); color: var(--emerald); }
+        .analytics-table-wrap { border: 1px solid var(--border-color); border-radius: 12px; overflow-x: auto; background: var(--bg-main); }
+        .analytics-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+        .analytics-table th, .analytics-table td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border-color); vertical-align: middle; }
+        .analytics-table th { background: var(--bg-alt); color: var(--text-subtle); font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.04em; }
+        .analytics-table tr:last-child td { border-bottom: none; }
+        @media (max-width: 960px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 640px) { .kpi-grid { grid-template-columns: minmax(0, 1fr); } .chart-bars { gap: 4px; } }
         @media (max-width: 960px) {
             .nav-links { display: none; }
             .mobile-toggle { display: inline-flex; }
@@ -252,7 +283,7 @@
                     </svg>
                 </div>
                 <div>
-                    <div class="brand-title">MEDIA LINK</div>
+                    <div class="brand-title">MEDIA-INK</div>
                     <div class="brand-sub">Dev_Arjeson Platforms</div>
                 </div>
             </a>
@@ -304,7 +335,7 @@
     <section id="accueil" class="hero">
         <div class="container">
             <h1>Solutions Numériques, <span class="gradient-text">Applications, Logiciels</span> & Outils GSM</h1>
-            <p>Découvrez les plateformes développées par <strong>MEDIA LINK / Dev_Arjeson Platforms</strong> au Congo-Kinshasa. Commandez vos outils GSM, licences Windows/Office, crédits ou applications directement sur WhatsApp.</p>
+            <p>Découvrez les plateformes développées par <strong>MEDIA-INK / Dev_Arjeson Platforms</strong> au Congo-Kinshasa. Commandez vos outils GSM, licences Windows/Office, crédits ou applications directement sur WhatsApp.</p>
             <div class="hero-actions">
                 <a href="#catalogue" class="btn-primary" onclick="launchCatalogSubsections(event)">Découvrir le catalogue</a>
                 <a href="#assistance" class="btn-secondary">Ouvrir un ticket d'assistance</a>
@@ -437,7 +468,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <div class="brand-title" style="margin-bottom: 8px;">MEDIA LINK</div>
+                    <div class="brand-title" style="margin-bottom: 8px;">MEDIA-INK</div>
                     <p style="font-size: 0.86rem; color: var(--text-muted);"><strong>ARJESON ELECTRONICS COMPANY / Dev_Arjeson Platforms</strong> — Outils GSM, logiciels, applications et assistance technique.</p>
                 </div>
                 <div>
@@ -507,7 +538,7 @@
             <button type="button" class="modal-close" onclick="closeAdmin()">✕</button>
             <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-right:36px;">
                 <div>
-                    <h3 style="font-size: 1.3rem; font-weight: 800;">Gestion Admin — MEDIA LINK</h3>
+                    <h3 style="font-size: 1.3rem; font-weight: 800;">Gestion Admin — MEDIA-INK</h3>
                     <div id="adminSessionInfo" style="font-size:0.8rem; color:var(--emerald); font-weight:700;"></div>
                 </div>
                 <div style="display:flex; gap:8px; flex-wrap:wrap;">
@@ -520,6 +551,7 @@
                 <button type="button" class="admin-tab" data-admin-tab="categories" onclick="switchAdminTab('categories')">Catalogues / Catégories</button>
                 <button type="button" class="admin-tab" data-admin-tab="services" onclick="switchAdminTab('services')">Services</button>
                 <button type="button" class="admin-tab" data-admin-tab="tickets" onclick="switchAdminTab('tickets')">Tickets</button>
+                <button type="button" class="admin-tab" data-admin-tab="analytics" onclick="switchAdminTab('analytics')">📊 Suivi &amp; Ventes</button>
                 <button type="button" class="admin-tab" data-admin-tab="admins" onclick="switchAdminTab('admins')">Admins</button>
             </div>
 
@@ -627,6 +659,74 @@
                 <div id="adminTicketsList"></div>
             </div>
 
+            <!-- ONGLET SUIVI VISITEURS & VENTES -->
+            <div id="adminTabAnalytics" style="display:none;">
+                <div class="kpi-grid" id="analyticsKpiGrid"></div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <strong style="font-size:0.95rem;">Activité des 7 derniers jours (Visites &amp; Ventes $)</strong>
+                        <div class="chart-legend">
+                            <span><span class="legend-dot" style="background:var(--brand-primary);"></span>Visiteurs</span>
+                            <span><span class="legend-dot" style="background:var(--emerald);"></span>Ventes ($)</span>
+                        </div>
+                    </div>
+                    <div class="chart-bars" id="analyticsChartBars"></div>
+                </div>
+
+                <form id="adminSaleForm" class="admin-panel-box">
+                    <strong style="display:block; margin-bottom:10px;">Enregistrer une commande / vente manuelle</strong>
+                    <div class="form-row-3">
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admSaleClient">Client *</label>
+                            <input type="text" id="admSaleClient" class="form-control" required placeholder="Nom ou WhatsApp">
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admSaleItem">Produit / Service *</label>
+                            <input type="text" id="admSaleItem" class="form-control" required placeholder="Ex: UAT PRO 1 an">
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admSaleAmount">Montant ($) *</label>
+                            <input type="number" step="0.01" min="0" id="admSaleAmount" class="form-control" required value="0">
+                        </div>
+                    </div>
+                    <div class="form-row" style="align-items:end;">
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admSaleStatus">Statut</label>
+                            <select id="admSaleStatus" class="form-control">
+                                <option value="paid">Vente effectuée (Payée)</option>
+                                <option value="pending">Commande en attente</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom:10px;">
+                            <label for="admRateCdf">Taux CDF pour 1 $</label>
+                            <input type="number" min="100" id="admRateCdf" class="form-control" value="2850" onchange="updateCdfRate(this.value)">
+                        </div>
+                    </div>
+                    <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                        <button type="submit" class="btn-primary" style="padding:10px 18px;">Enregistrer</button>
+                        <button type="button" class="btn-mini btn-mail" onclick="exportAnalyticsJson()">Exporter suivi (JSON)</button>
+                        <button type="button" class="btn-mini btn-del" onclick="resetAnalytics()">Réinitialiser stats</button>
+                    </div>
+                </form>
+
+                <div class="analytics-table-wrap">
+                    <table class="analytics-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Client</th>
+                                <th>Article / Offre</th>
+                                <th>Montant</th>
+                                <th>Statut</th>
+                                <th style="text-align:right;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminOrdersTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
             <!-- ONGLET ADMINS (AJOUT & SUPPRESSION) -->
             <div id="adminTabAdmins" style="display:none;">
                 <form id="adminAccountForm" class="admin-panel-box">
@@ -659,7 +759,8 @@
             services: 'arjeson_services_v1',
             admins: 'arjeson_admins_v1',
             tickets: 'arjeson_tickets',
-            cart: 'arjeson_cart'
+            cart: 'arjeson_cart',
+            analytics: 'arjeson_analytics_v1'
         };
 
         /* ==================== BASE COMPLÈTE DES OUTILS GSM / LICENCES ==================== */
@@ -899,7 +1000,14 @@
             categories: loadJson(STORAGE_KEYS.categories, DEFAULT_CATEGORIES),
             products: loadJson(STORAGE_KEYS.products, DEFAULT_PRODUCTS),
             services: loadJson(STORAGE_KEYS.services, DEFAULT_SERVICES),
-            admins: loadJson(STORAGE_KEYS.admins, DEFAULT_ADMINS)
+            admins: loadJson(STORAGE_KEYS.admins, DEFAULT_ADMINS),
+            analytics: loadJson(STORAGE_KEYS.analytics, {
+                totalVisits: 0,
+                uniqueVisitors: 0,
+                dailyVisits: {},
+                orders: [],
+                cdfRate: 2850
+            })
         };
         let activeAdminUser = null;
         let activeAdminTab = 'products';
@@ -917,7 +1025,7 @@
         function escapeHtml(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
         function formatPrice(p) { const n = Number(p) || 0; return n === 0 ? 'Sur demande' : `$ ${n}`; }
         function buildWhatsAppOrderUrl(toolName, offerName, delivery, price) {
-            const msg = `Bonjour MEDIA LINK, je souhaite commander :\n• Outil : ${toolName}\n• Offre : ${offerName}\n• Délai : ${delivery}\n• Prix : ${formatPrice(price)}`;
+            const msg = `Bonjour MEDIA-INK, je souhaite commander :\n• Outil : ${toolName}\n• Offre : ${offerName}\n• Délai : ${delivery}\n• Prix : ${formatPrice(price)}`;
             return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
         }
 
@@ -949,7 +1057,7 @@
                     <tr>
                         <td>
                             <div style="font-weight: 700; color: var(--text-main);">${escapeHtml(off.name)}</div>
-                            <a href="${buildWhatsAppOrderUrl(item.title, off.name, off.delivery, off.price)}" target="_blank" class="tool-order-mini">Commandez (WhatsApp)</a>
+                            <a href="${buildWhatsAppOrderUrl(item.title, off.name, off.delivery, off.price)}" target="_blank" class="tool-order-mini" onclick="trackOrderIntent('Visiteur Web', this.dataset.item, this.dataset.price)" data-item="${escapeHtml(item.title + ' — ' + off.name)}" data-price="${Number(off.price) || 0}">Commandez (WhatsApp)</a>
                         </td>
                         <td class="tool-time-cell">${escapeHtml(off.delivery)}</td>
                         <td class="tool-price-cell">${formatPrice(off.price)}</td>
@@ -976,7 +1084,7 @@
                         </div>
                         <div class="card-footer">
                             <div><span class="price-label">À partir de</span><span class="price-val">${formatPrice(item.price)}</span></div>
-                            <a href="${mainWaUrl}" target="_blank" class="btn-wa-order">Commandez</a>
+                            <a href="${mainWaUrl}" target="_blank" class="btn-wa-order" onclick="trackOrderIntent('Visiteur Web', this.dataset.item, this.dataset.price)" data-item="${escapeHtml(item.title)}" data-price="${Number(item.price) || 0}">Commandez</a>
                         </div>
                     </article>
                 `;
@@ -998,7 +1106,7 @@
                     </div>
                     <div class="card-footer">
                         <div><span class="price-label">Tarif</span><span class="price-val">${Number(item.price) === 0 ? 'Gratuit' : '$ ' + item.price}</span></div>
-                        <a href="${waUrl}" target="_blank" class="btn-wa-order">Commandez</a>
+                        <a href="${waUrl}" target="_blank" class="btn-wa-order" onclick="trackOrderIntent('Visiteur Web', this.dataset.item, this.dataset.price)" data-item="${escapeHtml(item.title)}" data-price="${Number(item.price) || 0}">Commandez</a>
                     </div>
                 </article>
             `;
@@ -1079,7 +1187,7 @@
                         <h3 class="card-title">${escapeHtml(srv.title)}</h3>
                         <p class="card-text">${escapeHtml(srv.desc)}</p>
                     </div>
-                    <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA LINK, je souhaite commander le service : ' + srv.title)}" target="_blank" class="btn-service">Commander sur WhatsApp</a>
+                    <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA-INK, je souhaite commander le service : ' + srv.title)}" target="_blank" class="btn-service">Commander sur WhatsApp</a>
                 </article>
             `).join('');
         }
@@ -1091,7 +1199,12 @@
             document.getElementById('cartTotal').textContent = '$ ' + state.cart.reduce((s, c) => s + (Number(c.price) || 0), 0);
             document.getElementById('cartCount').textContent = state.cart.length;
         }
-        function sendCartWhatsApp() { window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA LINK, je souhaite valider ma commande.')}`, '_blank'); }
+        function sendCartWhatsApp() {
+            const total = state.cart.reduce((s, c) => s + (Number(c.price) || 0), 0);
+            const itemsLabel = state.cart.length ? state.cart.map(c => c.title).join(', ') : 'Panier / Devis';
+            trackOrderIntent('Client Panier', itemsLabel, total);
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Bonjour MEDIA-INK, je souhaite valider ma commande : ' + itemsLabel + ' (Total: ' + formatPrice(total) + ')')}`, '_blank');
+        }
 
         /* ==================== AUTH & GESTION ADMIN ==================== */
         function syncAdminUI() {
@@ -1137,6 +1250,7 @@
             document.getElementById('adminTabCategories').style.display = tab === 'categories' ? 'block' : 'none';
             document.getElementById('adminTabServices').style.display = tab === 'services' ? 'block' : 'none';
             document.getElementById('adminTabTickets').style.display = tab === 'tickets' ? 'block' : 'none';
+            document.getElementById('adminTabAnalytics').style.display = tab === 'analytics' ? 'block' : 'none';
             document.getElementById('adminTabAdmins').style.display = tab === 'admins' ? 'block' : 'none';
             renderAdminPanel();
         }
@@ -1261,6 +1375,8 @@
                     <button type="button" class="btn-mini btn-del" onclick="deleteAdminTicket(${idx})">Supprimer</button>
                 </div>
             `).join('') || '<p style="color:var(--text-subtle);">Aucun ticket.</p>';
+
+            renderAnalyticsPanel();
 
             /* Admins */
             document.getElementById('adminAccountsList').innerHTML = state.admins.map((a, idx) => {
@@ -1506,7 +1622,212 @@
         }
         function clearTickets() { state.tickets = []; saveState(['tickets']); renderTickets(); }
 
+
+        /* ==================== SUIVI VISITEURS & VENTES ==================== */
+        function getDateKey(d = new Date()) {
+            return d.toISOString().slice(0, 10);
+        }
+
+        function recordPageVisit() {
+            if (!state.analytics || typeof state.analytics !== 'object') {
+                state.analytics = { totalVisits: 0, uniqueVisitors: 0, dailyVisits: {}, orders: [], cdfRate: 2850 };
+            }
+            const today = getDateKey();
+            state.analytics.totalVisits = (Number(state.analytics.totalVisits) || 0) + 1;
+            if (!state.analytics.dailyVisits) state.analytics.dailyVisits = {};
+            state.analytics.dailyVisits[today] = (Number(state.analytics.dailyVisits[today]) || 0) + 1;
+            if (!localStorage.getItem('arjeson_visitor_id')) {
+                localStorage.setItem('arjeson_visitor_id', 'v-' + Date.now() + '-' + Math.floor(Math.random() * 10000));
+                state.analytics.uniqueVisitors = (Number(state.analytics.uniqueVisitors) || 0) + 1;
+            }
+            saveState(['analytics']);
+        }
+
+        function trackOrderIntent(client, itemName, amount) {
+            const order = {
+                id: 'ORD-' + Date.now().toString().slice(-6),
+                date: new Date().toISOString(),
+                client: client || 'Visiteur Web',
+                item: itemName || 'Commande',
+                amount: Number(amount) || 0,
+                status: 'pending'
+            };
+            if (!Array.isArray(state.analytics.orders)) state.analytics.orders = [];
+            state.analytics.orders.unshift(order);
+            saveState(['analytics']);
+            if (activeAdminUser) renderAnalyticsPanel();
+        }
+
+        function toggleOrderStatus(id) {
+            const o = (state.analytics.orders || []).find(x => x.id === id);
+            if (!o) return;
+            o.status = o.status === 'paid' ? 'pending' : 'paid';
+            saveState(['analytics']);
+            renderAnalyticsPanel();
+            showToast(o.status === 'paid' ? 'Marquée comme vente effectuée.' : 'Remise en attente.');
+        }
+
+        function deleteOrder(id) {
+            state.analytics.orders = (state.analytics.orders || []).filter(x => x.id !== id);
+            saveState(['analytics']);
+            renderAnalyticsPanel();
+            showToast('Entrée supprimée.');
+        }
+
+        function updateCdfRate(val) {
+            const n = Number(val);
+            if (n >= 100) {
+                state.analytics.cdfRate = n;
+                saveState(['analytics']);
+                renderAnalyticsPanel();
+            }
+        }
+
+        function exportAnalyticsJson() {
+            const blob = new Blob([JSON.stringify(state.analytics, null, 2)], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `media-ink-suivi-${getDateKey()}.json`;
+            a.click();
+            URL.revokeObjectURL(a.href);
+        }
+
+        function resetAnalytics() {
+            if (!confirm('Réinitialiser toutes les statistiques de visiteurs et ventes ?')) return;
+            state.analytics = { totalVisits: 0, uniqueVisitors: 0, dailyVisits: {}, orders: [], cdfRate: state.analytics.cdfRate || 2850 };
+            saveState(['analytics']);
+            renderAnalyticsPanel();
+            showToast('Statistiques réinitialisées.');
+        }
+
+        function formatCdf(usd) {
+            const rate = Number(state.analytics.cdfRate) || 2850;
+            return Math.round((Number(usd) || 0) * rate).toLocaleString('fr-FR') + ' CDF';
+        }
+
+        function renderAnalyticsPanel() {
+            const a = state.analytics || { totalVisits: 0, uniqueVisitors: 0, dailyVisits: {}, orders: [], cdfRate: 2850 };
+            const orders = Array.isArray(a.orders) ? a.orders : [];
+            const paidOrders = orders.filter(o => o.status === 'paid');
+            const now = new Date();
+            const todayKey = getDateKey(now);
+            const visitsToday = (a.dailyVisits && a.dailyVisits[todayKey]) || 0;
+
+            const startOfWeek = new Date(now);
+            startOfWeek.setDate(now.getDate() - 6);
+            startOfWeek.setHours(0, 0, 0, 0);
+
+            const startOfMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+
+            const totalSales = paidOrders.reduce((s, o) => s + (Number(o.amount) || 0), 0);
+            const weeklySales = paidOrders.filter(o => new Date(o.date) >= startOfWeek).reduce((s, o) => s + (Number(o.amount) || 0), 0);
+            const monthlySales = paidOrders.filter(o => new Date(o.date) >= startOfMonth).reduce((s, o) => s + (Number(o.amount) || 0), 0);
+            const convRate = a.totalVisits > 0 ? ((paidOrders.length / a.totalVisits) * 100).toFixed(1) : '0.0';
+
+            const rateInput = document.getElementById('admRateCdf');
+            if (rateInput) rateInput.value = Number(a.cdfRate) || 2850;
+
+            const kpiGrid = document.getElementById('analyticsKpiGrid');
+            if (kpiGrid) {
+                kpiGrid.innerHTML = `
+                    <div class="kpi-card">
+                        <span class="kpi-label">Visiteurs totaux</span>
+                        <span class="kpi-value">${a.totalVisits || 0}</span>
+                        <span class="kpi-sub">Aujourd'hui : ${visitsToday} • Uniques : ${a.uniqueVisitors || 0}</span>
+                    </div>
+                    <div class="kpi-card amber">
+                        <span class="kpi-label">Commandes (Personnes)</span>
+                        <span class="kpi-value">${orders.length}</span>
+                        <span class="kpi-sub">${orders.length - paidOrders.length} en attente</span>
+                    </div>
+                    <div class="kpi-card emerald">
+                        <span class="kpi-label">Ventes effectuées</span>
+                        <span class="kpi-value">${paidOrders.length}</span>
+                        <span class="kpi-sub">Conversion : ${convRate} %</span>
+                    </div>
+                    <div class="kpi-card sky">
+                        <span class="kpi-label">Total Hebdomadaire</span>
+                        <span class="kpi-value">$ ${weeklySales.toFixed(2)}</span>
+                        <span class="kpi-sub">${formatCdf(weeklySales)}</span>
+                    </div>
+                    <div class="kpi-card emerald">
+                        <span class="kpi-label">Total Mensuel</span>
+                        <span class="kpi-value">$ ${monthlySales.toFixed(2)}</span>
+                        <span class="kpi-sub">${formatCdf(monthlySales)}</span>
+                    </div>
+                    <div class="kpi-card">
+                        <span class="kpi-label">Chiffre d'affaires total</span>
+                        <span class="kpi-value">$ ${totalSales.toFixed(2)}</span>
+                        <span class="kpi-sub">${formatCdf(totalSales)}</span>
+                    </div>
+                `;
+            }
+
+            // Graphique 7 derniers jours
+            const chartEl = document.getElementById('analyticsChartBars');
+            if (chartEl) {
+                const days = [];
+                for (let i = 6; i >= 0; i--) {
+                    const d = new Date(now);
+                    d.setDate(now.getDate() - i);
+                    const key = getDateKey(d);
+                    const vis = (a.dailyVisits && a.dailyVisits[key]) || 0;
+                    const sale = paidOrders.filter(o => (o.date || '').slice(0, 10) === key).reduce((s, o) => s + (Number(o.amount) || 0), 0);
+                    days.push({ label: d.toLocaleDateString('fr-FR', { weekday: 'short' }), vis, sale });
+                }
+                const maxVis = Math.max(1, ...days.map(d => d.vis));
+                const maxSale = Math.max(1, ...days.map(d => d.sale));
+                chartEl.innerHTML = days.map(d => `
+                    <div class="chart-col" title="${d.label} : ${d.vis} visite(s), $ ${d.sale.toFixed(2)}">
+                        <div class="chart-bar-group">
+                            <div class="bar-vis" style="height:${Math.round((d.vis / maxVis) * 100)}%;"></div>
+                            <div class="bar-sale" style="height:${d.sale > 0 ? Math.max(6, Math.round((d.sale / maxSale) * 100)) : 0}%;"></div>
+                        </div>
+                        <span class="chart-day">${d.label}</span>
+                    </div>
+                `).join('');
+            }
+
+            // Tableau des commandes & ventes
+            const tbody = document.getElementById('adminOrdersTableBody');
+            if (tbody) {
+                tbody.innerHTML = orders.map(o => `
+                    <tr>
+                        <td style="white-space:nowrap;">${new Date(o.date).toLocaleDateString('fr-FR')}</td>
+                        <td><strong>${escapeHtml(o.client)}</strong></td>
+                        <td>${escapeHtml(o.item)}</td>
+                        <td style="font-weight:800; color:var(--emerald); white-space:nowrap;">$ ${(Number(o.amount) || 0).toFixed(2)}</td>
+                        <td><span class="status-pill ${o.status === 'paid' ? 'status-paid' : 'status-pending'}">${o.status === 'paid' ? 'Payée' : 'En attente'}</span></td>
+                        <td style="text-align:right; white-space:nowrap;">
+                            <button type="button" class="btn-mini btn-edit" onclick="toggleOrderStatus('${escapeHtml(o.id)}')">${o.status === 'paid' ? 'Annuler' : 'Valider'}</button>
+                            <button type="button" class="btn-mini btn-del" onclick="deleteOrder('${escapeHtml(o.id)}')">✕</button>
+                        </td>
+                    </tr>
+                `).join('') || '<tr><td colspan="6" style="text-align:center; color:var(--text-subtle); padding:18px;">Aucune commande ou vente enregistrée.</td></tr>';
+            }
+        }
+
+        document.getElementById('adminSaleForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const client = document.getElementById('admSaleClient').value.trim();
+            const item = document.getElementById('admSaleItem').value.trim();
+            const amount = Number(document.getElementById('admSaleAmount').value) || 0;
+            const status = document.getElementById('admSaleStatus').value;
+            if (!client || !item) return;
+            if (!Array.isArray(state.analytics.orders)) state.analytics.orders = [];
+            state.analytics.orders.unshift({
+                id: 'ORD-' + Date.now().toString().slice(-6),
+                date: new Date().toISOString(),
+                client, item, amount, status
+            });
+            saveState(['analytics']);
+            e.target.reset();
+            renderAnalyticsPanel();
+            showToast('Enregistrement ajouté.');
+        });
+
         applyTheme();
+        recordPageVisit();
         syncAdminUI();
         renderCatalog();
         renderServices();
